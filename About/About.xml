@@ -9,4 +9,7 @@
   </supportedVersions>
   <packageId>cruesoe.exoduscore</packageId>
   <description>The Exodus pack's research tree: where each item is researched, and where each project sits in the research window. Research tabs with no projects are hidden. Adds Exodus's own research projects and removes content that doesn't fit the pack.</description>
+  <loadAfter>
+    <li>VanillaExpanded.VHE</li>
+  </loadAfter>
 </ModMetaData>
