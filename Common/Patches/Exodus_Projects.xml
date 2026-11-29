@@ -8,4 +8,52 @@
       </researchPrerequisites>
     </value>
   </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="Stool" or defName="Table1x2c" or defName="Table2x2c" or defName="Table2x4c" or defName="Table3x3c"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>Exodus_Woodworking</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/TerrainDef[defName="WoodPlankFloor"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>Exodus_Woodworking</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="Fence" or defName="FenceGate" or defName="PenMarker" or defName="AnimalFlap" or defName="EggBox" or defName="AnimalSleepingBox" or defName="AnimalBed"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>Exodus_AnimalHusbandry</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="TableSculpting"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>Exodus_Sculpting</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="Barricade" or defName="Sandbags" or defName="TrapSpike"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>Exodus_Defenses</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/TerrainDef[@Name="FlagstoneBase"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>Stonecutting</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
 </Patch>

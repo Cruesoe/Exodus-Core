@@ -12,4 +12,61 @@
     <researchViewX>0.00</researchViewX>
     <researchViewY>7.00</researchViewY>
   </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Exodus_Woodworking</defName>
+    <label>woodworking</label>
+    <description>Build stools, tables and wooden floors.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <prerequisites>
+      <li>Exodus_Cooking</li>
+    </prerequisites>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>7.00</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Exodus_AnimalHusbandry</defName>
+    <label>animal husbandry</label>
+    <description>Build fences, gates, pen markers, animal flaps, egg boxes and animal beds to keep animals.</description>
+    <baseCost>400</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <prerequisites>
+      <li>Exodus_Woodworking</li>
+    </prerequisites>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>7.00</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Exodus_Sculpting</defName>
+    <label>sculpting</label>
+    <description>Build an art bench to make sculptures.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <prerequisites>
+      <li>Exodus_Woodworking</li>
+    </prerequisites>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>7.70</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Exodus_Defenses</defName>
+    <label>defenses</label>
+    <description>Build barricades, sandbags and spike traps.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>7.70</researchViewY>
+  </ResearchProjectDef>
 </Defs>
