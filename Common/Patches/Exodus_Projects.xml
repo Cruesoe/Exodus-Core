@@ -49,6 +49,38 @@
     </value>
   </Operation>
   <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="Plant_Corn" or defName="Plant_Cotton" or defName="Plant_Haygrass"]/plant</xpath>
+    <value>
+      <sowResearchPrerequisites>
+        <li>Exodus_CropCultivation</li>
+      </sowResearchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="Plant_Healroot" or defName="Plant_Smokeleaf" or defName="Plant_Hops" or defName="Plant_Psychoid"]/plant</xpath>
+    <value>
+      <sowResearchPrerequisites>
+        <li>Exodus_Herbalism</li>
+      </sowResearchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="Plant_Rose" or defName="Plant_Daylily" or defName="Plant_Dandelion" or defName="Plant_Tinctoria" or defName="VEE_Plant_Bluebell" or defName="VEE_Plant_Gardenia" or defName="VEE_Plant_Gentian" or defName="VEE_Plant_Petunia"]/plant</xpath>
+    <value>
+      <sowResearchPrerequisites>
+        <li>Exodus_Gardening</li>
+      </sowResearchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PlantPot"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>Exodus_Gardening</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
     <xpath>/Defs/TerrainDef[@Name="FlagstoneBase"]</xpath>
     <value>
       <researchPrerequisites>

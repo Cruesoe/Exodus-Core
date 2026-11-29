@@ -69,4 +69,46 @@
     <researchViewX>0.00</researchViewX>
     <researchViewY>7.70</researchViewY>
   </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Exodus_CropCultivation</defName>
+    <label>crop cultivation</label>
+    <description>Sow corn, cotton and haygrass.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>2.10</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Exodus_Herbalism</defName>
+    <label>herbalism</label>
+    <description>Sow healroot, smokeleaf, hops and psychoid.</description>
+    <baseCost>400</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <prerequisites>
+      <li>Exodus_CropCultivation</li>
+    </prerequisites>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>1.40</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Exodus_Gardening</defName>
+    <label>gardening</label>
+    <description>Sow flowers and dye plants, and build plant pots.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <prerequisites>
+      <li>Exodus_CropCultivation</li>
+    </prerequisites>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>0.70</researchViewY>
+  </ResearchProjectDef>
 </Defs>
