@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Exodus_Cooking</defName>
+    <label>cooking</label>
+    <description>Build a fueled stove and a butcher table, moving cooking and butchering on from the campfire and the butcher spot.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>7.00</researchViewY>
+  </ResearchProjectDef>
+</Defs>
