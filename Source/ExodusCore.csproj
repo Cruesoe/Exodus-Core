@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>ExodusCore</RootNamespace>
+    <AssemblyName>ExodusCore</AssemblyName>
+    <Nullable>enable</Nullable>
+    <UseHarmony>false</UseHarmony>
+    <UnityModules>CoreModule</UnityModules>
+  </PropertyGroup>
+</Project>

@@ -8,5 +8,5 @@
     <li>1.7</li>
   </supportedVersions>
   <packageId>cruesoe.exoduscore</packageId>
-  <description>The Exodus pack's research tree: where each item is researched, and where each project sits in the research window.</description>
+  <description>The Exodus pack's research tree: where each item is researched, and where each project sits in the research window. Research tabs with no projects are hidden.</description>
 </ModMetaData>
