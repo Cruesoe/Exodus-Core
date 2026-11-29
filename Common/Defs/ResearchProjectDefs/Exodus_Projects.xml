@@ -18,9 +18,6 @@
     <description>Build stools, tables and wooden floors.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
-    <prerequisites>
-      <li>Exodus_Cooking</li>
-    </prerequisites>
     <tags>
       <li>ClassicStart</li>
     </tags>
