@@ -108,4 +108,49 @@
     <researchViewX>1.00</researchViewX>
     <researchViewY>0.70</researchViewY>
   </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Exodus_Storage</defName>
+    <label>storage</label>
+    <description>Build shelves, crates, pallets and weapon racks to keep goods off the ground.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <prerequisites>
+      <li>Exodus_Woodworking</li>
+    </prerequisites>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>3.50</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Exodus_FineStorage</defName>
+    <label>fine storage</label>
+    <description>Build display shelves and cabinets, wardrobes, outfit stands and bookcases.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>Exodus_Storage</li>
+    </prerequisites>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>3.50</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Exodus_FineFurnishings</defName>
+    <label>fine furnishings</label>
+    <description>Build ornate doors, royal beds, thrones, drapes, braziers, steles, sarcophagi and display cases.</description>
+    <baseCost>400</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>ComplexFurniture</li>
+    </prerequisites>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>3.50</researchViewY>
+  </ResearchProjectDef>
 </Defs>

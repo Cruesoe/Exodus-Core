@@ -12,6 +12,8 @@
   <loadAfter>
     <li>forti.rimmarket</li>
     <li>ReGrowth.BOTR.Core</li>
+    <li>sbz.bookcase</li>
+    <li>sbz.neatstorage</li>
     <li>VanillaExpanded.VHE</li>
   </loadAfter>
 </ModMetaData>
