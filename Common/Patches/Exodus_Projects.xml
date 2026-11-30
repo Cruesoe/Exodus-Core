@@ -44,6 +44,14 @@
     </value>
   </Operation>
   <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="SimpleResearchBench"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>ComplexFurniture</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
     <xpath>/Defs/ThingDef[defName="TableSculpting"]</xpath>
     <value>
       <researchPrerequisites>
