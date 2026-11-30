@@ -8,13 +8,8 @@
       </researchPrerequisites>
     </value>
   </Operation>
-  <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/ThingDef[defName="Stone_Campfire" or defName="Stone_DarklightCampfire"]</xpath>
-    <value>
-      <researchPrerequisites Inherit="False">
-        <li>Exodus_Cooking</li>
-      </researchPrerequisites>
-    </value>
+  <Operation Class="PatchOperationRemove">
+    <xpath>/Defs/ThingDef[defName="Stone_Campfire" or defName="Stone_DarklightCampfire"]/designationCategory</xpath>
   </Operation>
   <Operation Class="PatchOperationAdd">
     <xpath>/Defs/ThingDef[defName="Bed_StoneSlab" or defName="VFE_Bed_StoneSlabDouble"]</xpath>
