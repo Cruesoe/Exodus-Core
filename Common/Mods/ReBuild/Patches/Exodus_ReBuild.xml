@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/ThingDef[defName="RB_DoubleDoor" or defName="RB_RusticWall"]</xpath>
+    <xpath>/Defs/ThingDef[defName="RB_DoubleDoor" or defName="Wall"]</xpath>
     <value>
       <researchPrerequisites>
         <li>Exodus_Woodworking</li>
