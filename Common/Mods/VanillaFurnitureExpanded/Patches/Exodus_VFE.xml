@@ -9,7 +9,7 @@
     </value>
   </Operation>
   <Operation Class="PatchOperationRemove">
-    <xpath>/Defs/ThingDef[defName="Stone_Campfire" or defName="Stone_DarklightCampfire"]/designationCategory</xpath>
+    <xpath>/Defs/ThingDef[@Name="VFE_FirepitBase"]/designationCategory</xpath>
   </Operation>
   <Operation Class="PatchOperationAdd">
     <xpath>/Defs/ThingDef[defName="Bed_StoneSlab" or defName="VFE_Bed_StoneSlabDouble"]</xpath>
