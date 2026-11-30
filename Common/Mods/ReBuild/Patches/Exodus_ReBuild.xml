@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="RB_DoubleDoor" or defName="RB_RusticWall"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>Exodus_Woodworking</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="Ludeon.RimWorld.Ideology">
+    <xpath>/Defs/TerrainDef[defName="RB_WoodPlankFloor_Transhumanist"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>Exodus_Woodworking</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/TerrainDef[defName="RB_FinePlankWood"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>Exodus_FineFurnishings</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="RB_OrnateWall"]/researchPrerequisites</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>Exodus_FineFurnishings</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+</Patch>
