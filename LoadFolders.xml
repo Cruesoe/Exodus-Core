@@ -6,6 +6,7 @@
     <li IfModActive="Ludeon.RimWorld.Odyssey">Common/Mods/Odyssey</li>
     <li IfModActive="ReBuild.COTR.DoorsAndCorners">Common/Mods/ReBuild</li>
     <li IfModActive="ReGrowth.BOTR.Core">Common/Mods/ReGrowth</li>
+    <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
     <li>1.6</li>
   </v1.6>
@@ -15,6 +16,7 @@
     <li IfModActive="Ludeon.RimWorld.Odyssey">Common/Mods/Odyssey</li>
     <li IfModActive="ReBuild.COTR.DoorsAndCorners">Common/Mods/ReBuild</li>
     <li IfModActive="ReGrowth.BOTR.Core">Common/Mods/ReGrowth</li>
+    <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
     <li>1.7</li>
   </v1.7>
