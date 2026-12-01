@@ -1858,6 +1858,46 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="DrugProduction"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="DrugProduction"]/prerequisites</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>Exodus_Herbalism</li>
+          <li>PsychoidBrewing</li>
+        </prerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="DrugProduction"]</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>Exodus_Herbalism</li>
+          <li>PsychoidBrewing</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="DrugProduction"]/hiddenPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="DrugProduction"]/hiddenPrerequisites</xpath>
+      <value>
+        <hiddenPrerequisites Inherit="False">
+          <li>Smithing</li>
+        </hiddenPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="DrugProduction"]</xpath>
+      <value>
+        <hiddenPrerequisites Inherit="False">
+          <li>Smithing</li>
+        </hiddenPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="Electricity"]/researchViewX</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Electricity"]/researchViewX</xpath>
@@ -2788,6 +2828,25 @@
       <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]</xpath>
       <value>
         <researchViewY>4.9</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]/prerequisites</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>Smithing</li>
+        </prerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>Smithing</li>
+        </prerequisites>
       </value>
     </nomatch>
   </Operation>
