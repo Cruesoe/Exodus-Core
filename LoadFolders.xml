@@ -6,7 +6,6 @@
     <li IfModActive="Ludeon.RimWorld.Odyssey">Common/Mods/Odyssey</li>
     <li IfModActive="ReBuild.COTR.DoorsAndCorners">Common/Mods/ReBuild</li>
     <li IfModActive="ReGrowth.BOTR.Core">Common/Mods/ReGrowth</li>
-    <li IfModActive="cruesoe.research.levels">Common/Mods/ResearchLevels</li>
     <li IfModActive="asunib.TheseAreOurPeople">Common/Mods/TheseAreOurPeople</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
@@ -18,7 +17,6 @@
     <li IfModActive="Ludeon.RimWorld.Odyssey">Common/Mods/Odyssey</li>
     <li IfModActive="ReBuild.COTR.DoorsAndCorners">Common/Mods/ReBuild</li>
     <li IfModActive="ReGrowth.BOTR.Core">Common/Mods/ReGrowth</li>
-    <li IfModActive="cruesoe.research.levels">Common/Mods/ResearchLevels</li>
     <li IfModActive="asunib.TheseAreOurPeople">Common/Mods/TheseAreOurPeople</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>

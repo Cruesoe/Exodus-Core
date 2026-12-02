@@ -1434,6 +1434,21 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]/baseCost</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]/prerequisites</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]/prerequisites</xpath>
@@ -1573,6 +1588,21 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cocoa"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cocoa"]/baseCost</xpath>
+      <value>
+        <baseCost>800</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cocoa"]</xpath>
+      <value>
+        <baseCost>800</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="ColoredLights"]/researchViewX</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="ColoredLights"]/researchViewX</xpath>
@@ -1663,6 +1693,21 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing"]/baseCost</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing"]</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing"]/prerequisites</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing"]/prerequisites</xpath>
@@ -1723,6 +1768,21 @@
       <xpath>/Defs/ResearchProjectDef[defName="ComplexFurniture"]</xpath>
       <value>
         <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="ComplexFurniture"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="ComplexFurniture"]/baseCost</xpath>
+      <value>
+        <baseCost>1000</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="ComplexFurniture"]</xpath>
+      <value>
+        <baseCost>1000</baseCost>
       </value>
     </nomatch>
   </Operation>
@@ -2073,6 +2133,21 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Exodus_Diplomacy"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Exodus_Diplomacy"]/baseCost</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Exodus_Diplomacy"]</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="Exodus_Gardening"]/researchViewX</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Exodus_Gardening"]/researchViewX</xpath>
@@ -2159,6 +2234,36 @@
       <xpath>/Defs/ResearchProjectDef[defName="Exodus_Sculpting"]</xpath>
       <value>
         <researchViewY>4.9</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Exodus_Sculpting"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Exodus_Sculpting"]/baseCost</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Exodus_Sculpting"]</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Exodus_Storage"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Exodus_Storage"]/baseCost</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Exodus_Storage"]</xpath>
+      <value>
+        <baseCost>400</baseCost>
       </value>
     </nomatch>
   </Operation>
@@ -2594,6 +2699,21 @@
       <xpath>/Defs/ResearchProjectDef[defName="Greatbow"]</xpath>
       <value>
         <researchViewY>7.7</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Greatbow"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Greatbow"]/baseCost</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Greatbow"]</xpath>
+      <value>
+        <baseCost>600</baseCost>
       </value>
     </nomatch>
   </Operation>
@@ -3202,6 +3322,21 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="MF_BasicFurniture"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="MF_BasicFurniture"]/baseCost</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="MF_BasicFurniture"]</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="MF_BasicFurniture"]/prerequisites</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="MF_BasicFurniture"]/prerequisites</xpath>
@@ -3792,6 +3927,21 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/baseCost</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/prerequisites</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/prerequisites</xpath>
@@ -3837,6 +3987,21 @@
       <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]</xpath>
       <value>
         <researchViewY>2.8</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]/baseCost</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]</xpath>
+      <value>
+        <baseCost>400</baseCost>
       </value>
     </nomatch>
   </Operation>
@@ -4206,6 +4371,21 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="RG_BerryCultivation"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="RG_BerryCultivation"]/baseCost</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="RG_BerryCultivation"]</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="RG_BerryCultivation"]/prerequisites</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="RG_BerryCultivation"]/prerequisites</xpath>
@@ -4349,6 +4529,21 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/baseCost</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites</xpath>
@@ -4473,6 +4668,21 @@
       <xpath>/Defs/ResearchProjectDef[defName="RoyalApparel"]</xpath>
       <value>
         <researchViewY>5.6</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="RoyalApparel"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="RoyalApparel"]/baseCost</xpath>
+      <value>
+        <baseCost>1000</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="RoyalApparel"]</xpath>
+      <value>
+        <baseCost>1000</baseCost>
       </value>
     </nomatch>
   </Operation>
@@ -5326,6 +5536,21 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="TreeSowing"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="TreeSowing"]/baseCost</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="TreeSowing"]</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="TreeSowing"]/prerequisites</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="TreeSowing"]/prerequisites</xpath>
@@ -5628,5 +5853,269 @@
         <researchViewY>0</researchViewY>
       </value>
     </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Research: Levels</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+            <value>
+              <level>3</level>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAddModExtension">
+            <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]</xpath>
+            <value>
+              <li Class="ResearchLevels.ResearchLevelExtension">
+                <level>3</level>
+              </li>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Cocoa"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Cocoa"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+            <value>
+              <level>4</level>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAddModExtension">
+            <xpath>/Defs/ResearchProjectDef[defName="Cocoa"]</xpath>
+            <value>
+              <li Class="ResearchLevels.ResearchLevelExtension">
+                <level>4</level>
+              </li>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+            <value>
+              <level>2</level>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAddModExtension">
+            <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing"]</xpath>
+            <value>
+              <li Class="ResearchLevels.ResearchLevelExtension">
+                <level>2</level>
+              </li>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="ComplexFurniture"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="ComplexFurniture"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+            <value>
+              <level>5</level>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAddModExtension">
+            <xpath>/Defs/ResearchProjectDef[defName="ComplexFurniture"]</xpath>
+            <value>
+              <li Class="ResearchLevels.ResearchLevelExtension">
+                <level>5</level>
+              </li>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Exodus_Diplomacy"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Exodus_Diplomacy"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+            <value>
+              <level>2</level>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAddModExtension">
+            <xpath>/Defs/ResearchProjectDef[defName="Exodus_Diplomacy"]</xpath>
+            <value>
+              <li Class="ResearchLevels.ResearchLevelExtension">
+                <level>2</level>
+              </li>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Exodus_Sculpting"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Exodus_Sculpting"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+            <value>
+              <level>2</level>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAddModExtension">
+            <xpath>/Defs/ResearchProjectDef[defName="Exodus_Sculpting"]</xpath>
+            <value>
+              <li Class="ResearchLevels.ResearchLevelExtension">
+                <level>2</level>
+              </li>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Exodus_Storage"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Exodus_Storage"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+            <value>
+              <level>2</level>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAddModExtension">
+            <xpath>/Defs/ResearchProjectDef[defName="Exodus_Storage"]</xpath>
+            <value>
+              <li Class="ResearchLevels.ResearchLevelExtension">
+                <level>2</level>
+              </li>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Greatbow"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Greatbow"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+            <value>
+              <level>3</level>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAddModExtension">
+            <xpath>/Defs/ResearchProjectDef[defName="Greatbow"]</xpath>
+            <value>
+              <li Class="ResearchLevels.ResearchLevelExtension">
+                <level>3</level>
+              </li>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="MF_BasicFurniture"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="MF_BasicFurniture"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+            <value>
+              <level>2</level>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAddModExtension">
+            <xpath>/Defs/ResearchProjectDef[defName="MF_BasicFurniture"]</xpath>
+            <value>
+              <li Class="ResearchLevels.ResearchLevelExtension">
+                <level>2</level>
+              </li>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+            <value>
+              <level>2</level>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAddModExtension">
+            <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]</xpath>
+            <value>
+              <li Class="ResearchLevels.ResearchLevelExtension">
+                <level>2</level>
+              </li>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+            <value>
+              <level>2</level>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAddModExtension">
+            <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]</xpath>
+            <value>
+              <li Class="ResearchLevels.ResearchLevelExtension">
+                <level>2</level>
+              </li>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="RG_BerryCultivation"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="RG_BerryCultivation"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+            <value>
+              <level>2</level>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAddModExtension">
+            <xpath>/Defs/ResearchProjectDef[defName="RG_BerryCultivation"]</xpath>
+            <value>
+              <li Class="ResearchLevels.ResearchLevelExtension">
+                <level>2</level>
+              </li>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+            <value>
+              <level>2</level>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAddModExtension">
+            <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]</xpath>
+            <value>
+              <li Class="ResearchLevels.ResearchLevelExtension">
+                <level>2</level>
+              </li>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="RoyalApparel"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="RoyalApparel"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+            <value>
+              <level>5</level>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAddModExtension">
+            <xpath>/Defs/ResearchProjectDef[defName="RoyalApparel"]</xpath>
+            <value>
+              <li Class="ResearchLevels.ResearchLevelExtension">
+                <level>5</level>
+              </li>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="TreeSowing"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="TreeSowing"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+            <value>
+              <level>3</level>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAddModExtension">
+            <xpath>/Defs/ResearchProjectDef[defName="TreeSowing"]</xpath>
+            <value>
+              <li Class="ResearchLevels.ResearchLevelExtension">
+                <level>3</level>
+              </li>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
   </Operation>
 </Patch>
