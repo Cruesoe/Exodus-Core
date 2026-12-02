@@ -100,7 +100,13 @@
     </value>
   </Operation>
   <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/ThingDef[defName="Apparel_TribalA" or defName="Apparel_TribalHeaddress" or defName="Apparel_WarVeil" or defName="Apparel_WarMask"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="Apparel_TribalA" or defName="Apparel_WarVeil" or defName="Apparel_WarMask"]/recipeMaker</xpath>
+    <value>
+      <researchPrerequisite>Exodus_BasicClothing</researchPrerequisite>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="Apparel_TribalHeaddress"]/recipeMaker/researchPrerequisite</xpath>
     <value>
       <researchPrerequisite>Exodus_BasicClothing</researchPrerequisite>
     </value>
