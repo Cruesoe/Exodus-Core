@@ -67,6 +67,18 @@
     <researchViewY>7.70</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
+    <defName>Exodus_BasicClothing</defName>
+    <label>basic clothing</label>
+    <description>Make tribalwear, tribal headdresses, veils and war masks.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>8.40</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
     <defName>Exodus_CropCultivation</defName>
     <label>crop cultivation</label>
     <description>Sow corn, cotton and haygrass.</description>
