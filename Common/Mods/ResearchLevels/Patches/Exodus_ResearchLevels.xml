@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Each level is set on an existing level extension or added as a new one, so the result is the same whichever of the two mods patches first. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="ComplexClothing" or defName="Pemmican" or defName="RG_BerryCultivation" or defName="MF_BasicFurniture" or defName="PassiveCooler"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+    <value>
+      <level>2</level>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[(defName="ComplexClothing" or defName="Pemmican" or defName="RG_BerryCultivation" or defName="MF_BasicFurniture" or defName="PassiveCooler") and not(modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"])]</xpath>
+    <value>
+      <li Class="ResearchLevels.ResearchLevelExtension">
+        <level>2</level>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="Greatbow" or defName="TreeSowing" or defName="CarpetMaking"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+    <value>
+      <level>3</level>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[(defName="Greatbow" or defName="TreeSowing" or defName="CarpetMaking") and not(modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"])]</xpath>
+    <value>
+      <li Class="ResearchLevels.ResearchLevelExtension">
+        <level>3</level>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="Cocoa"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+    <value>
+      <level>4</level>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="Cocoa" and not(modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"])]</xpath>
+    <value>
+      <li Class="ResearchLevels.ResearchLevelExtension">
+        <level>4</level>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="ComplexFurniture" or defName="RoyalApparel"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+    <value>
+      <level>5</level>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[(defName="ComplexFurniture" or defName="RoyalApparel") and not(modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"])]</xpath>
+    <value>
+      <li Class="ResearchLevels.ResearchLevelExtension">
+        <level>5</level>
+      </li>
+    </value>
+  </Operation>
+</Patch>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing" or defName="Pemmican" or defName="PassiveCooler"]/baseCost</xpath>
+    <value>
+      <baseCost>400</baseCost>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="Greatbow" or defName="TreeSowing" or defName="CarpetMaking"]/baseCost</xpath>
+    <value>
+      <baseCost>600</baseCost>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="Cocoa"]/baseCost</xpath>
+    <value>
+      <baseCost>800</baseCost>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="ComplexFurniture"]/baseCost</xpath>
+    <value>
+      <baseCost>1000</baseCost>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Royalty</li>
+    </mods>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="RoyalApparel"]/baseCost</xpath>
+      <value>
+        <baseCost>1000</baseCost>
+      </value>
+    </match>
+  </Operation>
+</Patch>

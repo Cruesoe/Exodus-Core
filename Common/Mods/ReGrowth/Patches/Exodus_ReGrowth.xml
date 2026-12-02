@@ -16,4 +16,10 @@
       </sowResearchPrerequisites>
     </value>
   </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="RG_BerryCultivation"]/baseCost</xpath>
+    <value>
+      <baseCost>400</baseCost>
+    </value>
+  </Operation>
 </Patch>

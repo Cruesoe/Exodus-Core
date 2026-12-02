@@ -43,7 +43,7 @@
     <defName>Exodus_Sculpting</defName>
     <label>sculpting</label>
     <description>Build an art bench to make sculptures.</description>
-    <baseCost>300</baseCost>
+    <baseCost>400</baseCost>
     <techLevel>Neolithic</techLevel>
     <prerequisites>
       <li>Exodus_Woodworking</li>
@@ -124,7 +124,7 @@
     <defName>Exodus_Storage</defName>
     <label>storage</label>
     <description>Build shelves, crates, pallets and weapon racks to keep goods off the ground.</description>
-    <baseCost>300</baseCost>
+    <baseCost>400</baseCost>
     <techLevel>Neolithic</techLevel>
     <prerequisites>
       <li>Exodus_Woodworking</li>
