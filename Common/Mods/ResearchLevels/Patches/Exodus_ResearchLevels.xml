@@ -3,14 +3,14 @@
   <!-- Each level is set on an existing level extension or added as a new one, so the result is the same whichever of the two mods patches first. -->
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/ResearchProjectDef[defName="ComplexClothing" or defName="Pemmican" or defName="RG_BerryCultivation" or defName="MF_BasicFurniture" or defName="PassiveCooler"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
+    <xpath>Defs/ResearchProjectDef[defName="ComplexClothing" or defName="Pemmican" or defName="RG_BerryCultivation" or defName="MF_BasicFurniture" or defName="PassiveCooler" or defName="RecurveBow"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
     <value>
       <level>2</level>
     </value>
   </Operation>
   <Operation Class="PatchOperationAddModExtension">
     <success>Always</success>
-    <xpath>Defs/ResearchProjectDef[(defName="ComplexClothing" or defName="Pemmican" or defName="RG_BerryCultivation" or defName="MF_BasicFurniture" or defName="PassiveCooler") and not(modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"])]</xpath>
+    <xpath>Defs/ResearchProjectDef[(defName="ComplexClothing" or defName="Pemmican" or defName="RG_BerryCultivation" or defName="MF_BasicFurniture" or defName="PassiveCooler" or defName="RecurveBow") and not(modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"])]</xpath>
     <value>
       <li Class="ResearchLevels.ResearchLevelExtension">
         <level>2</level>

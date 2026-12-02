@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing" or defName="Pemmican" or defName="PassiveCooler"]/baseCost</xpath>
+    <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing" or defName="Pemmican" or defName="PassiveCooler" or defName="RecurveBow"]/baseCost</xpath>
     <value>
       <baseCost>400</baseCost>
     </value>
