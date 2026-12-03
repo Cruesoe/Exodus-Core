@@ -40,7 +40,6 @@
     <li IfModActive="VanillaExpanded.VFESpacer">Common/Mods/VanillaFurnitureExpandedSpacerModule</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
     <li IfModActive="VanillaExpanded.HelixienGas">Common/Mods/VanillaHelixienGasExpanded</li>
-    <li IfModActive="vanillaquestsexpanded.dronefactory">Common/Mods/VanillaQuestsExpandedDroneFactory</li>
     <li IfModActive="VanillaExpanded.Temperature">Common/Mods/VanillaTemperatureExpanded</li>
     <li IfModActive="OskarPotocki.VanillaVehiclesExpanded">Common/Mods/VanillaVehiclesExpanded</li>
     <li IfModActive="OskarPotocki.VanillaVehiclesExpandedTier3">Common/Mods/VanillaVehiclesExpandedTier3</li>
@@ -88,7 +87,6 @@
     <li IfModActive="VanillaExpanded.VFESpacer">Common/Mods/VanillaFurnitureExpandedSpacerModule</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
     <li IfModActive="VanillaExpanded.HelixienGas">Common/Mods/VanillaHelixienGasExpanded</li>
-    <li IfModActive="vanillaquestsexpanded.dronefactory">Common/Mods/VanillaQuestsExpandedDroneFactory</li>
     <li IfModActive="VanillaExpanded.Temperature">Common/Mods/VanillaTemperatureExpanded</li>
     <li IfModActive="OskarPotocki.VanillaVehiclesExpanded">Common/Mods/VanillaVehiclesExpanded</li>
     <li IfModActive="OskarPotocki.VanillaVehiclesExpandedTier3">Common/Mods/VanillaVehiclesExpandedTier3</li>
