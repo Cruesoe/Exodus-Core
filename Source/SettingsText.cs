@@ -4,9 +4,6 @@ namespace ResearchUnified;
 
 public class SettingsText
 {
-    public readonly string research = "ResearchUnified_SectionResearch".Translate();
-    public readonly string disableFactor = "ResearchUnified_DisableTechLevelCostFactor".Translate();
-    public readonly string disableFactorTip = "ResearchUnified_DisableTechLevelCostFactorTip".Translate();
     public readonly string levelsHeading = "ResearchUnified_SectionLevels".Translate();
     public readonly string style = "ResearchUnified_Style".Translate();
     public readonly string styleTip = "ResearchUnified_StyleTip".Translate();

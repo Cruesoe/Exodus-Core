@@ -12,7 +12,7 @@
 
 Research projects show a level instead of a cost: up to four stars in one of three tiers, twelve levels in all, so you can see at a glance how big a step a project is without counting points. Each project costs its level's amount, and a project the tree doesn't give a level, whichever mod adds it, gets the level nearest its cost when the game starts.
 
-The levels allow for a tribal start, so the vanilla extra cost for research above your colony's tech level, 50% per tech level, is turned off. You can turn it back on in the mod settings, where you can also pick the level symbols (gray, blue and gold stars; bronze, silver and gold stars; outlined, filled and edged stars; or dots, stars and diamonds) and type your own cost for each level.
+A project costs the same whatever era you start in: the vanilla extra cost for research above your colony's tech level, 50% per tech level, is removed. In the mod settings you can pick the level symbols (gray, blue and gold stars; bronze, silver and gold stars; outlined, filled and edged stars; or dots, stars and diamonds) and type your own cost for each level.
 
 Safe to add to an existing save: research you've already finished stays finished.
 

@@ -15,15 +15,14 @@ public static class SettingsPage
     private const string Part = "ResearchUnified.Settings";
 
     // Open cards. Lifetime: session.
-    private static readonly List<string> Open = new List<string> { "Levels", "Research" };
+    private static readonly List<string> Open = new List<string> { "Levels" };
     private static readonly Func<float, float, float> Cards = DrawCards;
     private static readonly Action<Listing_Standard> LevelsBody = Levels;
-    private static readonly Action<Listing_Standard> ResearchBody = Research;
     private static readonly Func<List<ChoiceSection>> StyleChoices = BuildStyleChoices;
     private static readonly Action DrawAction = DrawCore;
 
     private static SettingsCards cards;
-    private static Texture2D researchIcon, levelsIcon;
+    private static Texture2D levelsIcon;
     private static Vector2 scroll;
     private static float contentHeight;
     private static Rect drawRect;
@@ -67,7 +66,6 @@ public static class SettingsPage
         if (cards == null)
         {
             cards = new SettingsCards("ResearchUnified", () => Open);
-            researchIcon = CoreWidgets.Icon("flask");
             levelsIcon = CoreWidgets.Icon("star");
         }
         drawRect = inRect;
@@ -92,7 +90,6 @@ public static class SettingsPage
     {
         SettingsText text = ResearchUnifiedMod.Strings;
         y = cards.Card(y, width, "Levels", levelsIcon, text.levelsHeading, null, LevelsBody);
-        y = cards.Card(y, width, "Research", researchIcon, text.research, null, ResearchBody);
         return y;
     }
 
@@ -130,12 +127,6 @@ public static class SettingsPage
             listing.Gap(4f);
             SettingsCards.Warning(listing, text.restartNeeded);
         }
-    }
-
-    private static void Research(Listing_Standard listing)
-    {
-        SettingsText text = ResearchUnifiedMod.Strings;
-        SettingsCards.Tick(listing, text.disableFactor, ref ResearchUnifiedMod.Settings.disableTechLevelCostFactor, text.disableFactorTip);
     }
 
     // Built when the menu opens

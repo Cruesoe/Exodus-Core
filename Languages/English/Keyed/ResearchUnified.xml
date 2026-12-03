@@ -15,8 +15,4 @@
   <ResearchUnified_NothingToReset>Every level has its usual cost.</ResearchUnified_NothingToReset>
   <ResearchUnified_RestartNeeded>Restart the game for the new costs to apply.</ResearchUnified_RestartNeeded>
 
-  <ResearchUnified_SectionResearch>Research</ResearchUnified_SectionResearch>
-  <ResearchUnified_DisableTechLevelCostFactor>Disable tech level cost adjustment</ResearchUnified_DisableTechLevelCostFactor>
-  <ResearchUnified_DisableTechLevelCostFactorTip>Research above your faction's tech level costs what its level costs. The levels already allow for a tribal start. Without this, vanilla adds 50% to the cost for each tech level a project is above yours, on top of its level's cost.</ResearchUnified_DisableTechLevelCostFactorTip>
-
 </LanguageData>

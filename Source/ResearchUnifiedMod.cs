@@ -74,8 +74,6 @@ public class ResearchUnifiedMod : Mod
             listing.Label(strings.restartNeeded);
             GUI.color = Color.white;
         }
-        listing.GapLine();
-        listing.CheckboxLabeled(strings.disableFactor, ref Settings.disableTechLevelCostFactor, strings.disableFactorTip);
         listing.End();
     }
 

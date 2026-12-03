@@ -26,8 +26,6 @@ public static class CostDisplay
     public static string ProgressLabel(string label, ResearchProjectDef project) =>
         LevelStars.HidesCost(project) ? Percent(project) : label;
 
-    public static TaggedString HideCostComparison(TaggedString comparison) => Prefs.DevMode ? comparison : new TaggedString("");
-
     public static string Percent(ResearchProjectDef project)
     {
         float percent = project.ProgressPercent;
