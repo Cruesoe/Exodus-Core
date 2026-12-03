@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="RimMarket_MarketStalls"]/researchViewX</xpath>
       <value>
-        <researchViewX>3</researchViewX>
+        <researchViewX>6</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="RimMarket_MarketStalls"]</xpath>
       <value>
-        <researchViewX>3</researchViewX>
+        <researchViewX>6</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -20,13 +20,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="RimMarket_MarketStalls"]/researchViewY</xpath>
       <value>
-        <researchViewY>4.9</researchViewY>
+        <researchViewY>9.8</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="RimMarket_MarketStalls"]</xpath>
       <value>
-        <researchViewY>4.9</researchViewY>
+        <researchViewY>9.8</researchViewY>
       </value>
     </nomatch>
   </Operation>
