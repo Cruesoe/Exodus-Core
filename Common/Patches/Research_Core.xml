@@ -965,13 +965,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FineFurnishings"]/researchViewY</xpath>
       <value>
-        <researchViewY>7.7</researchViewY>
+        <researchViewY>7</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FineFurnishings"]</xpath>
       <value>
-        <researchViewY>7.7</researchViewY>
+        <researchViewY>7</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -995,13 +995,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FineStorage"]/researchViewX</xpath>
       <value>
-        <researchViewX>4</researchViewX>
+        <researchViewX>3</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FineStorage"]</xpath>
       <value>
-        <researchViewX>4</researchViewX>
+        <researchViewX>3</researchViewX>
       </value>
     </nomatch>
   </Operation>

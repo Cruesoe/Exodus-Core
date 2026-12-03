@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]/researchViewX</xpath>
       <value>
-        <researchViewX>4</researchViewX>
+        <researchViewX>3</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]</xpath>
       <value>
-        <researchViewX>4</researchViewX>
+        <researchViewX>3</researchViewX>
       </value>
     </nomatch>
   </Operation>

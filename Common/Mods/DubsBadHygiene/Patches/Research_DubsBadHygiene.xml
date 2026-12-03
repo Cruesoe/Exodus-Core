@@ -560,13 +560,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="LogBoilers"]/researchViewY</xpath>
       <value>
-        <researchViewY>7.7</researchViewY>
+        <researchViewY>4.9</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="LogBoilers"]</xpath>
       <value>
-        <researchViewY>7.7</researchViewY>
+        <researchViewY>4.9</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -740,13 +740,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Saunas"]/researchViewY</xpath>
       <value>
-        <researchViewY>6.3</researchViewY>
+        <researchViewY>4.2</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Saunas"]</xpath>
       <value>
-        <researchViewY>6.3</researchViewY>
+        <researchViewY>4.2</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -815,13 +815,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SewageSludgeComposting"]/researchViewX</xpath>
       <value>
-        <researchViewX>4</researchViewX>
+        <researchViewX>5</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SewageSludgeComposting"]</xpath>
       <value>
-        <researchViewX>4</researchViewX>
+        <researchViewX>5</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -830,13 +830,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SewageSludgeComposting"]/researchViewY</xpath>
       <value>
-        <researchViewY>2.8</researchViewY>
+        <researchViewY>4.2</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SewageSludgeComposting"]</xpath>
       <value>
-        <researchViewY>2.8</researchViewY>
+        <researchViewY>4.2</researchViewY>
       </value>
     </nomatch>
   </Operation>
