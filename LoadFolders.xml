@@ -4,42 +4,20 @@
     <li>/</li>
     <li>Common</li>
     <li IfModNotActive="OskarPotocki.VFE.Tribals">Common/ResearchSpot</li>
-    <li IfModActive="sarg.alphamechs">Common/Mods/AlphaMechs</li>
     <li IfModActive="Ludeon.RimWorld.Anomaly">Common/Mods/Anomaly</li>
-    <li IfModActive="Mortis.ApexMechanoids">Common/Mods/ApexMechanoids</li>
     <li IfModActive="Ludeon.RimWorld.Biotech">Common/Mods/Biotech</li>
     <li IfModActive="sbz.Bookcase">Common/Mods/Bookcase</li>
-    <li IfModActive="ferny.CaptureExpansion">Common/Mods/CaptureExpansion</li>
-    <li IfModActive="NuanKi.GarageDoorsExpanded">Common/Mods/GarageDoorsExpanded</li>
     <li IfModActive="Ludeon.RimWorld.Ideology">Common/Mods/Ideology</li>
-    <li IfModActive="local.moredoorvariants">Common/Mods/MoreDoorVariants</li>
     <li IfModActive="sbz.NeatStorage">Common/Mods/NeatStorage</li>
     <li IfModActive="Ludeon.RimWorld.Odyssey">Common/Mods/Odyssey</li>
     <li IfModActive="ReBuild.COTR.DoorsAndCorners">Common/Mods/ReBuild</li>
-    <li IfModActive="reel.expanded.storage">Common/Mods/ReelSExpandedStorage</li>
     <li IfModActive="ReGrowth.BOTR.Core">Common/Mods/ReGrowth</li>
     <li IfModActive="forti.rimmarket">Common/Mods/RimMarket</li>
     <li IfModActive="Ludeon.RimWorld.Royalty">Common/Mods/Royalty</li>
     <li IfModActive="asunib.TheseAreOurPeople">Common/Mods/TheseAreOurPeople</li>
     <li IfModActive="VanillaExpanded.VEE">Common/Mods/VanillaEventsExpanded</li>
-    <li IfModActive="OskarPotocki.VFE.Deserters">Common/Mods/VanillaFactionsExpandedDeserters</li>
-    <li IfModActive="OskarPotocki.VFE.Empire">Common/Mods/VanillaFactionsExpandedEmpire</li>
-    <li IfModActive="OskarPotocki.VFE.Medieval2">Common/Mods/VanillaFactionsExpandedMedieval2</li>
-    <li IfModActive="OskarPotocki.VFE.Pirates">Common/Mods/VanillaFactionsExpandedPirates</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
-    <li IfModActive="VanillaExpanded.VFEArchitect">Common/Mods/VanillaFurnitureExpandedArchitect</li>
-    <li IfModActive="VanillaExpanded.VFEFactory">Common/Mods/VanillaFurnitureExpandedFactory</li>
-    <li IfModActive="VanillaExpanded.VFEFarming">Common/Mods/VanillaFurnitureExpandedFarming</li>
-    <li IfModActive="VanillaExpanded.VFEPower">Common/Mods/VanillaFurnitureExpandedPower</li>
-    <li IfModActive="VanillaExpanded.VFEProduction">Common/Mods/VanillaFurnitureExpandedProduction</li>
-    <li IfModActive="VanillaExpanded.VFESecurity">Common/Mods/VanillaFurnitureExpandedSecurity</li>
-    <li IfModActive="VanillaExpanded.VFESpacer">Common/Mods/VanillaFurnitureExpandedSpacerModule</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
-    <li IfModActive="VanillaExpanded.HelixienGas">Common/Mods/VanillaHelixienGasExpanded</li>
-    <li IfModActive="VanillaExpanded.Temperature">Common/Mods/VanillaTemperatureExpanded</li>
-    <li IfModActive="OskarPotocki.VanillaVehiclesExpanded">Common/Mods/VanillaVehiclesExpanded</li>
-    <li IfModActive="OskarPotocki.VanillaVehiclesExpandedTier3">Common/Mods/VanillaVehiclesExpandedTier3</li>
-    <li IfModActive="VanillaExpanded.VWE">Common/Mods/VanillaWeaponsExpanded</li>
     <li>1.6</li>
     <li IfModActive="LazyFridayStudio.UIRethemed.Core">1.6/Mods/UIRethemedCore</li>
   </v1.6>
@@ -47,42 +25,20 @@
     <li>/</li>
     <li>Common</li>
     <li IfModNotActive="OskarPotocki.VFE.Tribals">Common/ResearchSpot</li>
-    <li IfModActive="sarg.alphamechs">Common/Mods/AlphaMechs</li>
     <li IfModActive="Ludeon.RimWorld.Anomaly">Common/Mods/Anomaly</li>
-    <li IfModActive="Mortis.ApexMechanoids">Common/Mods/ApexMechanoids</li>
     <li IfModActive="Ludeon.RimWorld.Biotech">Common/Mods/Biotech</li>
     <li IfModActive="sbz.Bookcase">Common/Mods/Bookcase</li>
-    <li IfModActive="ferny.CaptureExpansion">Common/Mods/CaptureExpansion</li>
-    <li IfModActive="NuanKi.GarageDoorsExpanded">Common/Mods/GarageDoorsExpanded</li>
     <li IfModActive="Ludeon.RimWorld.Ideology">Common/Mods/Ideology</li>
-    <li IfModActive="local.moredoorvariants">Common/Mods/MoreDoorVariants</li>
     <li IfModActive="sbz.NeatStorage">Common/Mods/NeatStorage</li>
     <li IfModActive="Ludeon.RimWorld.Odyssey">Common/Mods/Odyssey</li>
     <li IfModActive="ReBuild.COTR.DoorsAndCorners">Common/Mods/ReBuild</li>
-    <li IfModActive="reel.expanded.storage">Common/Mods/ReelSExpandedStorage</li>
     <li IfModActive="ReGrowth.BOTR.Core">Common/Mods/ReGrowth</li>
     <li IfModActive="forti.rimmarket">Common/Mods/RimMarket</li>
     <li IfModActive="Ludeon.RimWorld.Royalty">Common/Mods/Royalty</li>
     <li IfModActive="asunib.TheseAreOurPeople">Common/Mods/TheseAreOurPeople</li>
     <li IfModActive="VanillaExpanded.VEE">Common/Mods/VanillaEventsExpanded</li>
-    <li IfModActive="OskarPotocki.VFE.Deserters">Common/Mods/VanillaFactionsExpandedDeserters</li>
-    <li IfModActive="OskarPotocki.VFE.Empire">Common/Mods/VanillaFactionsExpandedEmpire</li>
-    <li IfModActive="OskarPotocki.VFE.Medieval2">Common/Mods/VanillaFactionsExpandedMedieval2</li>
-    <li IfModActive="OskarPotocki.VFE.Pirates">Common/Mods/VanillaFactionsExpandedPirates</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
-    <li IfModActive="VanillaExpanded.VFEArchitect">Common/Mods/VanillaFurnitureExpandedArchitect</li>
-    <li IfModActive="VanillaExpanded.VFEFactory">Common/Mods/VanillaFurnitureExpandedFactory</li>
-    <li IfModActive="VanillaExpanded.VFEFarming">Common/Mods/VanillaFurnitureExpandedFarming</li>
-    <li IfModActive="VanillaExpanded.VFEPower">Common/Mods/VanillaFurnitureExpandedPower</li>
-    <li IfModActive="VanillaExpanded.VFEProduction">Common/Mods/VanillaFurnitureExpandedProduction</li>
-    <li IfModActive="VanillaExpanded.VFESecurity">Common/Mods/VanillaFurnitureExpandedSecurity</li>
-    <li IfModActive="VanillaExpanded.VFESpacer">Common/Mods/VanillaFurnitureExpandedSpacerModule</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
-    <li IfModActive="VanillaExpanded.HelixienGas">Common/Mods/VanillaHelixienGasExpanded</li>
-    <li IfModActive="VanillaExpanded.Temperature">Common/Mods/VanillaTemperatureExpanded</li>
-    <li IfModActive="OskarPotocki.VanillaVehiclesExpanded">Common/Mods/VanillaVehiclesExpanded</li>
-    <li IfModActive="OskarPotocki.VanillaVehiclesExpandedTier3">Common/Mods/VanillaVehiclesExpandedTier3</li>
-    <li IfModActive="VanillaExpanded.VWE">Common/Mods/VanillaWeaponsExpanded</li>
     <li>1.7</li>
     <li IfModActive="LazyFridayStudio.UIRethemed.Core">1.7/Mods/UIRethemedCore</li>
   </v1.7>

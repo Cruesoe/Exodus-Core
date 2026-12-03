@@ -31,36 +31,14 @@ Not compatible with Research: Total or Research: Inflation, which change researc
   </incompatibleWith>
   <loadAfter>
     <li>asunib.TheseAreOurPeople</li>
-    <li>ferny.CaptureExpansion</li>
     <li>forti.rimmarket</li>
     <li>LazyFridayStudio.UIRethemed.Core</li>
-    <li>local.moredoorvariants</li>
-    <li>Mortis.ApexMechanoids</li>
-    <li>NuanKi.GarageDoorsExpanded</li>
-    <li>OskarPotocki.VanillaVehiclesExpanded</li>
-    <li>OskarPotocki.VanillaVehiclesExpandedTier3</li>
-    <li>OskarPotocki.VFE.Deserters</li>
-    <li>OskarPotocki.VFE.Empire</li>
-    <li>OskarPotocki.VFE.Medieval2</li>
-    <li>OskarPotocki.VFE.Pirates</li>
     <li>ReBuild.COTR.DoorsAndCorners</li>
-    <li>reel.expanded.storage</li>
     <li>ReGrowth.BOTR.Core</li>
-    <li>sarg.alphamechs</li>
     <li>sbz.Bookcase</li>
     <li>sbz.NeatStorage</li>
-    <li>VanillaExpanded.HelixienGas</li>
-    <li>VanillaExpanded.Temperature</li>
     <li>VanillaExpanded.VEE</li>
-    <li>VanillaExpanded.VFEArchitect</li>
     <li>VanillaExpanded.VFECore</li>
-    <li>VanillaExpanded.VFEFactory</li>
-    <li>VanillaExpanded.VFEFarming</li>
-    <li>VanillaExpanded.VFEPower</li>
-    <li>VanillaExpanded.VFEProduction</li>
-    <li>VanillaExpanded.VFESecurity</li>
-    <li>VanillaExpanded.VFESpacer</li>
     <li>VanillaExpanded.VHE</li>
-    <li>VanillaExpanded.VWE</li>
   </loadAfter>
 </ModMetaData>
