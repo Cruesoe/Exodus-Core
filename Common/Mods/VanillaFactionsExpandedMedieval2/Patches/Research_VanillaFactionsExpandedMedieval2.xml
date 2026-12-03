@@ -50,13 +50,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Beekeeping"]/researchViewX</xpath>
       <value>
-        <researchViewX>4</researchViewX>
+        <researchViewX>2</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Beekeeping"]</xpath>
       <value>
-        <researchViewX>4</researchViewX>
+        <researchViewX>2</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -342,6 +342,25 @@
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_MedievalArchitecture"]</xpath>
       <value>
         <baseCost>500</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Smithing"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Smithing"]/prerequisites</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>VFEM2_MedievalArchitecture</li>
+        </prerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Smithing"]</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>VFEM2_MedievalArchitecture</li>
+        </prerequisites>
       </value>
     </nomatch>
   </Operation>
