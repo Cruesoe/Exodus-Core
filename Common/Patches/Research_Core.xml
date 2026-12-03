@@ -4392,6 +4392,46 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="ComplexFurniture"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="ComplexFurniture"]/prerequisites</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>Cruesoe_BasicFurniture</li>
+        </prerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="ComplexFurniture"]</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>Cruesoe_BasicFurniture</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Devilstrand"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Devilstrand"]/prerequisites</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>Cruesoe_Gardening</li>
+          <li>Cruesoe_Herbalism</li>
+        </prerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Devilstrand"]</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>Cruesoe_Gardening</li>
+          <li>Cruesoe_Herbalism</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="DrugProduction"]/prerequisites</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="DrugProduction"]/prerequisites</xpath>

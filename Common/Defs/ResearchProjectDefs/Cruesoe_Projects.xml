@@ -15,7 +15,7 @@
   <ResearchProjectDef>
     <defName>Cruesoe_Woodworking</defName>
     <label>woodworking</label>
-    <description>Build stools, tables and wooden floors.</description>
+    <description>Build wooden walls, doors and floors.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <tags>
@@ -119,6 +119,21 @@
     </tags>
     <researchViewX>1.00</researchViewX>
     <researchViewY>0.70</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_BasicFurniture</defName>
+    <label>basic furniture</label>
+    <description>Build stools, tables and other simple furniture.</description>
+    <baseCost>400</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <prerequisites>
+      <li>Cruesoe_Woodworking</li>
+    </prerequisites>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>4.20</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>Cruesoe_Storage</defName>

@@ -4,7 +4,7 @@
     <xpath>/Defs/ThingDef[defName="Table_1x1c"]</xpath>
     <value>
       <researchPrerequisites>
-        <li>MF_BasicFurniture</li>
+        <li>Cruesoe_BasicFurniture</li>
       </researchPrerequisites>
     </value>
   </Operation>
@@ -42,18 +42,6 @@
         <li>Cruesoe_FineFurnishings</li>
         <li>Electricity</li>
       </researchPrerequisites>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/ThingDef/researchPrerequisites/li[text()="MF_RoyalFurniture"]</xpath>
-    <value>
-      <li>Cruesoe_FineFurnishings</li>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/ThingDef/researchPrerequisites/li[text()="MF_WasteDisposal"]</xpath>
-    <value>
-      <li>SterileMaterials</li>
     </value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -101,8 +89,5 @@
     <value>
       <baseCost>600</baseCost>
     </value>
-  </Operation>
-  <Operation Class="PatchOperationRemove">
-    <xpath>/Defs/ResearchProjectDef[defName="MF_RoyalFurniture" or defName="MF_WasteDisposal"]</xpath>
   </Operation>
 </Patch>
