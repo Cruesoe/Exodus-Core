@@ -5064,6 +5064,25 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Defenses"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Defenses"]/prerequisites</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>Cruesoe_BasicWeapons</li>
+        </prerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Defenses"]</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>Cruesoe_BasicWeapons</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Sculpting"]/prerequisites</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Sculpting"]/prerequisites</xpath>
