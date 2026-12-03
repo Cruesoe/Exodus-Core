@@ -4,7 +4,7 @@ using Verse;
 
 namespace ResearchUnified;
 
-// A project costs its level's amount whatever the colony's tech level.
+// The tech level penalty is built into baseCost at startup, so it isn't applied again.
 [HarmonyPatch(typeof(ResearchProjectDef), nameof(ResearchProjectDef.CostFactor), new[] { typeof(TechLevel) })]
 public static class Patch_ResearchProjectDef_CostFactor
 {
