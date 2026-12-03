@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Heraldry"]/baseCost</xpath>
       <value>
-        <baseCost>533</baseCost>
+        <baseCost>500</baseCost>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Heraldry"]</xpath>
       <value>
-        <baseCost>533</baseCost>
+        <baseCost>500</baseCost>
       </value>
     </nomatch>
   </Operation>
@@ -20,13 +20,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_MedievalArchitecture"]/baseCost</xpath>
       <value>
-        <baseCost>533</baseCost>
+        <baseCost>500</baseCost>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_MedievalArchitecture"]</xpath>
       <value>
-        <baseCost>533</baseCost>
+        <baseCost>500</baseCost>
       </value>
     </nomatch>
   </Operation>

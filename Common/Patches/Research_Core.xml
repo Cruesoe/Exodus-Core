@@ -3800,13 +3800,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing"]/baseCost</xpath>
       <value>
-        <baseCost>267</baseCost>
+        <baseCost>300</baseCost>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing"]</xpath>
       <value>
-        <baseCost>267</baseCost>
+        <baseCost>300</baseCost>
       </value>
     </nomatch>
   </Operation>
@@ -3822,21 +3822,6 @@
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Diplomacy"]</xpath>
       <value>
         <baseCost>400</baseCost>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FineFurnishings"]/baseCost</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FineFurnishings"]/baseCost</xpath>
-      <value>
-        <baseCost>533</baseCost>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FineFurnishings"]</xpath>
-      <value>
-        <baseCost>533</baseCost>
       </value>
     </nomatch>
   </Operation>
@@ -3931,21 +3916,6 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="LongBlades"]/baseCost</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ResearchProjectDef[defName="LongBlades"]/baseCost</xpath>
-      <value>
-        <baseCost>533</baseCost>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="LongBlades"]</xpath>
-      <value>
-        <baseCost>533</baseCost>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="MedicineProduction"]/baseCost</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="MedicineProduction"]/baseCost</xpath>
@@ -4006,32 +3976,17 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]/baseCost</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]/baseCost</xpath>
-      <value>
-        <baseCost>400</baseCost>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]</xpath>
-      <value>
-        <baseCost>400</baseCost>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="PlateArmor"]/baseCost</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="PlateArmor"]/baseCost</xpath>
       <value>
-        <baseCost>533</baseCost>
+        <baseCost>500</baseCost>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="PlateArmor"]</xpath>
       <value>
-        <baseCost>533</baseCost>
+        <baseCost>500</baseCost>
       </value>
     </nomatch>
   </Operation>
@@ -4115,13 +4070,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Smithing"]/baseCost</xpath>
       <value>
-        <baseCost>533</baseCost>
+        <baseCost>500</baseCost>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Smithing"]</xpath>
       <value>
-        <baseCost>533</baseCost>
+        <baseCost>500</baseCost>
       </value>
     </nomatch>
   </Operation>

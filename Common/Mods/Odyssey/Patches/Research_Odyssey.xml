@@ -440,13 +440,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]/baseCost</xpath>
       <value>
-        <baseCost>533</baseCost>
+        <baseCost>500</baseCost>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]</xpath>
       <value>
-        <baseCost>533</baseCost>
+        <baseCost>500</baseCost>
       </value>
     </nomatch>
   </Operation>
