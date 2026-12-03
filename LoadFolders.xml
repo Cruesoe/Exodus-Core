@@ -3,10 +3,19 @@
   <v1.6>
     <li>/</li>
     <li>Common</li>
+    <li IfModNotActive="OskarPotocki.VFE.Tribals">Common/ResearchSpot</li>
+    <li IfModActive="Ludeon.RimWorld.Anomaly">Common/Mods/Anomaly</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">Common/Mods/Biotech</li>
+    <li IfModActive="sbz.Bookcase">Common/Mods/Bookcase</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">Common/Mods/Ideology</li>
+    <li IfModActive="sbz.NeatStorage">Common/Mods/NeatStorage</li>
     <li IfModActive="Ludeon.RimWorld.Odyssey">Common/Mods/Odyssey</li>
     <li IfModActive="ReBuild.COTR.DoorsAndCorners">Common/Mods/ReBuild</li>
     <li IfModActive="ReGrowth.BOTR.Core">Common/Mods/ReGrowth</li>
+    <li IfModActive="forti.rimmarket">Common/Mods/RimMarket</li>
+    <li IfModActive="Ludeon.RimWorld.Royalty">Common/Mods/Royalty</li>
     <li IfModActive="asunib.TheseAreOurPeople">Common/Mods/TheseAreOurPeople</li>
+    <li IfModActive="VanillaExpanded.VEE">Common/Mods/VanillaEventsExpanded</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
     <li>1.6</li>
@@ -14,10 +23,19 @@
   <v1.7>
     <li>/</li>
     <li>Common</li>
+    <li IfModNotActive="OskarPotocki.VFE.Tribals">Common/ResearchSpot</li>
+    <li IfModActive="Ludeon.RimWorld.Anomaly">Common/Mods/Anomaly</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">Common/Mods/Biotech</li>
+    <li IfModActive="sbz.Bookcase">Common/Mods/Bookcase</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">Common/Mods/Ideology</li>
+    <li IfModActive="sbz.NeatStorage">Common/Mods/NeatStorage</li>
     <li IfModActive="Ludeon.RimWorld.Odyssey">Common/Mods/Odyssey</li>
     <li IfModActive="ReBuild.COTR.DoorsAndCorners">Common/Mods/ReBuild</li>
     <li IfModActive="ReGrowth.BOTR.Core">Common/Mods/ReGrowth</li>
+    <li IfModActive="forti.rimmarket">Common/Mods/RimMarket</li>
+    <li IfModActive="Ludeon.RimWorld.Royalty">Common/Mods/Royalty</li>
     <li IfModActive="asunib.TheseAreOurPeople">Common/Mods/TheseAreOurPeople</li>
+    <li IfModActive="VanillaExpanded.VEE">Common/Mods/VanillaEventsExpanded</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
     <li>1.7</li>

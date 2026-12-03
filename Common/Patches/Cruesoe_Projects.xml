@@ -4,7 +4,7 @@
     <xpath>/Defs/ThingDef[defName="FueledStove" or defName="TableButcher"]</xpath>
     <value>
       <researchPrerequisites>
-        <li>Exodus_Cooking</li>
+        <li>Cruesoe_Cooking</li>
       </researchPrerequisites>
     </value>
   </Operation>
@@ -22,7 +22,7 @@
       <xpath>/Defs/ThingDef[defName="Stool" or defName="Table1x2c" or defName="Table2x2c" or defName="Table2x4c" or defName="Table3x3c"]</xpath>
       <value>
         <researchPrerequisites>
-          <li>Exodus_Woodworking</li>
+          <li>Cruesoe_Woodworking</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -31,7 +31,7 @@
     <xpath>/Defs/TerrainDef[defName="WoodPlankFloor"]</xpath>
     <value>
       <researchPrerequisites>
-        <li>Exodus_Woodworking</li>
+        <li>Cruesoe_Woodworking</li>
       </researchPrerequisites>
     </value>
   </Operation>
@@ -39,7 +39,7 @@
     <xpath>/Defs/ThingDef[defName="Fence" or defName="FenceGate" or defName="PenMarker" or defName="AnimalFlap" or defName="EggBox" or defName="AnimalSleepingBox" or defName="AnimalBed"]</xpath>
     <value>
       <researchPrerequisites>
-        <li>Exodus_AnimalHusbandry</li>
+        <li>Cruesoe_AnimalHusbandry</li>
       </researchPrerequisites>
     </value>
   </Operation>
@@ -55,7 +55,7 @@
     <xpath>/Defs/ThingDef[defName="TableSculpting"]</xpath>
     <value>
       <researchPrerequisites>
-        <li>Exodus_Sculpting</li>
+        <li>Cruesoe_Sculpting</li>
       </researchPrerequisites>
     </value>
   </Operation>
@@ -63,7 +63,7 @@
     <xpath>/Defs/ThingDef[defName="Barricade" or defName="Sandbags" or defName="TrapSpike"]</xpath>
     <value>
       <researchPrerequisites>
-        <li>Exodus_Defenses</li>
+        <li>Cruesoe_Defenses</li>
       </researchPrerequisites>
     </value>
   </Operation>
@@ -71,7 +71,7 @@
     <xpath>/Defs/ThingDef[defName="Plant_Corn" or defName="Plant_Cotton" or defName="Plant_Haygrass"]/plant</xpath>
     <value>
       <sowResearchPrerequisites>
-        <li>Exodus_CropCultivation</li>
+        <li>Cruesoe_CropCultivation</li>
       </sowResearchPrerequisites>
     </value>
   </Operation>
@@ -79,15 +79,15 @@
     <xpath>/Defs/ThingDef[defName="Plant_Healroot" or defName="Plant_Smokeleaf" or defName="Plant_Hops" or defName="Plant_Psychoid"]/plant</xpath>
     <value>
       <sowResearchPrerequisites>
-        <li>Exodus_Herbalism</li>
+        <li>Cruesoe_Herbalism</li>
       </sowResearchPrerequisites>
     </value>
   </Operation>
   <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/ThingDef[defName="Plant_Rose" or defName="Plant_Daylily" or defName="Plant_Dandelion" or defName="Plant_Tinctoria" or defName="VEE_Plant_Bluebell" or defName="VEE_Plant_Gardenia" or defName="VEE_Plant_Gentian" or defName="VEE_Plant_Petunia"]/plant</xpath>
+    <xpath>/Defs/ThingDef[defName="Plant_Rose" or defName="Plant_Daylily" or defName="Plant_Dandelion" or defName="Plant_Tinctoria"]/plant</xpath>
     <value>
       <sowResearchPrerequisites>
-        <li>Exodus_Gardening</li>
+        <li>Cruesoe_Gardening</li>
       </sowResearchPrerequisites>
     </value>
   </Operation>
@@ -95,20 +95,20 @@
     <xpath>/Defs/ThingDef[defName="PlantPot"]</xpath>
     <value>
       <researchPrerequisites>
-        <li>Exodus_Gardening</li>
+        <li>Cruesoe_Gardening</li>
       </researchPrerequisites>
     </value>
   </Operation>
   <Operation Class="PatchOperationAdd">
     <xpath>/Defs/ThingDef[defName="Apparel_TribalA" or defName="Apparel_WarVeil" or defName="Apparel_WarMask"]/recipeMaker</xpath>
     <value>
-      <researchPrerequisite>Exodus_BasicClothing</researchPrerequisite>
+      <researchPrerequisite>Cruesoe_BasicClothing</researchPrerequisite>
     </value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[defName="Apparel_TribalHeaddress"]/recipeMaker/researchPrerequisite</xpath>
     <value>
-      <researchPrerequisite>Exodus_BasicClothing</researchPrerequisite>
+      <researchPrerequisite>Cruesoe_BasicClothing</researchPrerequisite>
     </value>
   </Operation>
   <Operation Class="PatchOperationAdd">

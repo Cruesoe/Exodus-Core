@@ -39,7 +39,7 @@
     <xpath>/Defs/ThingDef[defName="VFE_RoyalLamp"]/researchPrerequisites</xpath>
     <value>
       <researchPrerequisites>
-        <li>Exodus_FineFurnishings</li>
+        <li>Cruesoe_FineFurnishings</li>
         <li>Electricity</li>
       </researchPrerequisites>
     </value>
@@ -47,7 +47,7 @@
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef/researchPrerequisites/li[text()="MF_RoyalFurniture"]</xpath>
     <value>
-      <li>Exodus_FineFurnishings</li>
+      <li>Cruesoe_FineFurnishings</li>
     </value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -60,7 +60,7 @@
     <xpath>/Defs/ThingDef[defName="VFE_AnimalSarcophagus"]/researchPrerequisites</xpath>
     <value>
       <researchPrerequisites>
-        <li>Exodus_FineFurnishings</li>
+        <li>Cruesoe_FineFurnishings</li>
       </researchPrerequisites>
     </value>
   </Operation>
@@ -68,7 +68,7 @@
     <xpath>/Defs/ThingDef[defName="Shelf_WeaponRack"]/researchPrerequisites</xpath>
     <value>
       <researchPrerequisites>
-        <li>Exodus_Storage</li>
+        <li>Cruesoe_Storage</li>
       </researchPrerequisites>
     </value>
   </Operation>
@@ -92,7 +92,7 @@
     <xpath>/Defs/ThingDef[defName="VFE_LongPlantPot"]/researchPrerequisites</xpath>
     <value>
       <researchPrerequisites>
-        <li>Exodus_Gardening</li>
+        <li>Cruesoe_Gardening</li>
       </researchPrerequisites>
     </value>
   </Operation>

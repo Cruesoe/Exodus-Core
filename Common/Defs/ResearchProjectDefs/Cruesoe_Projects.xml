@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <ResearchProjectDef>
-    <defName>Exodus_Cooking</defName>
+    <defName>Cruesoe_Cooking</defName>
     <label>cooking</label>
     <description>Build a fueled stove and a butcher table, moving cooking and butchering on from the campfire and the butcher spot.</description>
     <baseCost>300</baseCost>
@@ -13,7 +13,7 @@
     <researchViewY>7.00</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Exodus_Woodworking</defName>
+    <defName>Cruesoe_Woodworking</defName>
     <label>woodworking</label>
     <description>Build stools, tables and wooden floors.</description>
     <baseCost>300</baseCost>
@@ -25,13 +25,13 @@
     <researchViewY>7.00</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Exodus_AnimalHusbandry</defName>
+    <defName>Cruesoe_AnimalHusbandry</defName>
     <label>animal husbandry</label>
     <description>Build fences, gates, pen markers, animal flaps, egg boxes and animal beds to keep animals.</description>
     <baseCost>400</baseCost>
     <techLevel>Neolithic</techLevel>
     <prerequisites>
-      <li>Exodus_Woodworking</li>
+      <li>Cruesoe_Woodworking</li>
     </prerequisites>
     <tags>
       <li>ClassicStart</li>
@@ -40,13 +40,13 @@
     <researchViewY>7.00</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Exodus_Sculpting</defName>
+    <defName>Cruesoe_Sculpting</defName>
     <label>sculpting</label>
     <description>Build an art bench to make sculptures.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <prerequisites>
-      <li>Exodus_Woodworking</li>
+      <li>Cruesoe_Woodworking</li>
     </prerequisites>
     <tags>
       <li>ClassicStart</li>
@@ -55,7 +55,7 @@
     <researchViewY>7.70</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Exodus_Defenses</defName>
+    <defName>Cruesoe_Defenses</defName>
     <label>defenses</label>
     <description>Build barricades, sandbags and spike traps.</description>
     <baseCost>300</baseCost>
@@ -67,7 +67,7 @@
     <researchViewY>7.70</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Exodus_BasicClothing</defName>
+    <defName>Cruesoe_BasicClothing</defName>
     <label>basic clothing</label>
     <description>Make tribalwear, tribal headdresses, veils and war masks.</description>
     <baseCost>300</baseCost>
@@ -79,7 +79,7 @@
     <researchViewY>8.40</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Exodus_CropCultivation</defName>
+    <defName>Cruesoe_CropCultivation</defName>
     <label>crop cultivation</label>
     <description>Sow corn, cotton and haygrass.</description>
     <baseCost>300</baseCost>
@@ -91,13 +91,13 @@
     <researchViewY>2.10</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Exodus_Herbalism</defName>
+    <defName>Cruesoe_Herbalism</defName>
     <label>herbalism</label>
     <description>Sow healroot, smokeleaf, hops and psychoid.</description>
     <baseCost>400</baseCost>
     <techLevel>Neolithic</techLevel>
     <prerequisites>
-      <li>Exodus_CropCultivation</li>
+      <li>Cruesoe_CropCultivation</li>
     </prerequisites>
     <tags>
       <li>ClassicStart</li>
@@ -106,13 +106,13 @@
     <researchViewY>1.40</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Exodus_Gardening</defName>
+    <defName>Cruesoe_Gardening</defName>
     <label>gardening</label>
     <description>Sow flowers and dye plants, and build plant pots.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <prerequisites>
-      <li>Exodus_CropCultivation</li>
+      <li>Cruesoe_CropCultivation</li>
     </prerequisites>
     <tags>
       <li>ClassicStart</li>
@@ -121,13 +121,13 @@
     <researchViewY>0.70</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Exodus_Storage</defName>
+    <defName>Cruesoe_Storage</defName>
     <label>storage</label>
     <description>Build shelves, crates, pallets and weapon racks to keep goods off the ground.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <prerequisites>
-      <li>Exodus_Woodworking</li>
+      <li>Cruesoe_Woodworking</li>
     </prerequisites>
     <tags>
       <li>ClassicStart</li>
@@ -136,13 +136,13 @@
     <researchViewY>3.50</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Exodus_FineStorage</defName>
+    <defName>Cruesoe_FineStorage</defName>
     <label>fine storage</label>
     <description>Build display shelves and cabinets, wardrobes, outfit stands and bookcases.</description>
     <baseCost>300</baseCost>
     <techLevel>Medieval</techLevel>
     <prerequisites>
-      <li>Exodus_Storage</li>
+      <li>Cruesoe_Storage</li>
     </prerequisites>
     <tags>
       <li>ClassicStart</li>
@@ -151,7 +151,7 @@
     <researchViewY>3.50</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Exodus_FineFurnishings</defName>
+    <defName>Cruesoe_FineFurnishings</defName>
     <label>fine furnishings</label>
     <description>Build ornate doors, royal beds, thrones, drapes, braziers, steles, sarcophagi and display cases.</description>
     <baseCost>400</baseCost>

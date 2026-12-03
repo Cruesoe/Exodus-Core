@@ -4,7 +4,7 @@
     <xpath>/Defs/ThingDef[defName="TAOP_PlanningTable" or defName="TAOP_CampaignMap" or defName="TAOP_RunnersPost" or defName="TAOP_BulletinBoard"]</xpath>
     <value>
       <researchPrerequisites>
-        <li>Exodus_Diplomacy</li>
+        <li>Cruesoe_Diplomacy</li>
       </researchPrerequisites>
     </value>
   </Operation>

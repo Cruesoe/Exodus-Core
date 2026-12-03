@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <ResearchProjectDef>
-    <defName>Exodus_Diplomacy</defName>
+    <defName>Cruesoe_Diplomacy</defName>
     <label>diplomacy</label>
     <description>Set up a war room with a planning table and campaign maps to write the colony's charter, and build a runner's post and bulletin board to gather news of other factions.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <prerequisites>
-      <li>Exodus_Woodworking</li>
+      <li>Cruesoe_Woodworking</li>
     </prerequisites>
     <tags>
       <li>ClassicStart</li>

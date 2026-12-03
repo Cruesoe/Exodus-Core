@@ -4,7 +4,7 @@
     <xpath>/Defs/ThingDef[defName="RB_DoubleDoor" or defName="Wall"]</xpath>
     <value>
       <researchPrerequisites>
-        <li>Exodus_Woodworking</li>
+        <li>Cruesoe_Woodworking</li>
       </researchPrerequisites>
     </value>
   </Operation>
@@ -30,7 +30,7 @@
     <xpath>/Defs/TerrainDef[defName="RB_WoodPlankFloor_Transhumanist"]</xpath>
     <value>
       <researchPrerequisites>
-        <li>Exodus_Woodworking</li>
+        <li>Cruesoe_Woodworking</li>
       </researchPrerequisites>
     </value>
   </Operation>
@@ -38,7 +38,7 @@
     <xpath>/Defs/TerrainDef[defName="RB_FinePlankWood"]</xpath>
     <value>
       <researchPrerequisites>
-        <li>Exodus_FineFurnishings</li>
+        <li>Cruesoe_FineFurnishings</li>
       </researchPrerequisites>
     </value>
   </Operation>
@@ -46,7 +46,7 @@
     <xpath>/Defs/ThingDef[defName="RB_OrnateWall"]/researchPrerequisites</xpath>
     <value>
       <researchPrerequisites>
-        <li>Exodus_FineFurnishings</li>
+        <li>Cruesoe_FineFurnishings</li>
       </researchPrerequisites>
     </value>
   </Operation>

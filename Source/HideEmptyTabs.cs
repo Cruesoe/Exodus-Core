@@ -4,7 +4,7 @@ using System.Reflection;
 using RimWorld;
 using Verse;
 
-namespace ExodusCore;
+namespace ResearchUnified;
 
 // The research window shows every tab in the def database; tabs left with no project are taken out of it after loading.
 [StaticConstructorOnStartup]
@@ -17,7 +17,7 @@ public static class HideEmptyTabs
         var byName = typeof(DefDatabase<ResearchTabDef>).GetField("defsByName", Flags)?.GetValue(null) as Dictionary<string, ResearchTabDef>;
         if (list == null || byName == null)
         {
-            Log.Warning("[Exodus: Core] Research tab list not found; empty research tabs stay visible.");
+            Log.Warning("[Research: Unified] Research tab list not found; empty research tabs stay visible.");
             return;
         }
         var used = new HashSet<ResearchTabDef>(DefDatabase<ResearchProjectDef>.AllDefsListForReading.Select(p => p.tab));

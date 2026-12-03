@@ -1,21 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Exodus: Core</name>
+  <name>Research: Unified</name>
   <author>Cruesoe</author>
   <modVersion>261129</modVersion>
   <supportedVersions>
     <li>1.6</li>
     <li>1.7</li>
   </supportedVersions>
-  <packageId>cruesoe.exoduscore</packageId>
-  <description>The Exodus pack's research tree: where each item is researched, and where each project sits in the research window. Research tabs with no projects are hidden. Adds Exodus's own research projects and removes content that doesn't fit the pack.</description>
+  <packageId>cruesoe.research.unified</packageId>
+  <description>One research tree for all your mods. Items from different mods are researched together in shared projects, overlapping content is removed, and research tabs with no projects are hidden. Every change loads only with the mods it touches.</description>
   <loadAfter>
     <li>asunib.TheseAreOurPeople</li>
     <li>forti.rimmarket</li>
     <li>ReBuild.COTR.DoorsAndCorners</li>
     <li>ReGrowth.BOTR.Core</li>
-    <li>sbz.bookcase</li>
-    <li>sbz.neatstorage</li>
+    <li>sbz.Bookcase</li>
+    <li>sbz.NeatStorage</li>
+    <li>VanillaExpanded.VEE</li>
     <li>VanillaExpanded.VFECore</li>
     <li>VanillaExpanded.VHE</li>
   </loadAfter>

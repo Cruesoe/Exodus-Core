@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <ThingDef ParentName="BuildingBase">
-    <defName>Exodus_ResearchSpot</defName>
+    <defName>Cruesoe_ResearchSpot</defName>
     <label>research spot</label>
     <description>A place to think things through and scratch out ideas. Research here is slow because of the lack of writing implements and measuring tools.</description>
     <thingClass>Building_ResearchBench</thingClass>
     <graphicData>
-      <texPath>Things/Building/Exodus/ResearchSpot</texPath>
+      <texPath>Things/Building/Cruesoe/ResearchSpot</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(1,1)</drawSize>
     </graphicData>
