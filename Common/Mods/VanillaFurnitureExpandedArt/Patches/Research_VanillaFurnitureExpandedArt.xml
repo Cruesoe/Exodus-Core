@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]/researchViewX</xpath>
       <value>
-        <researchViewX>3</researchViewX>
+        <researchViewX>4</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]</xpath>
       <value>
-        <researchViewX>3</researchViewX>
+        <researchViewX>4</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -20,13 +20,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]/researchViewY</xpath>
       <value>
-        <researchViewY>5.6</researchViewY>
+        <researchViewY>8.4</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]</xpath>
       <value>
-        <researchViewY>5.6</researchViewY>
+        <researchViewY>8.4</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -140,13 +140,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Obelisk"]/researchViewX</xpath>
       <value>
-        <researchViewX>5</researchViewX>
+        <researchViewX>2</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Obelisk"]</xpath>
       <value>
-        <researchViewX>5</researchViewX>
+        <researchViewX>2</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -155,13 +155,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Obelisk"]/researchViewY</xpath>
       <value>
-        <researchViewY>6.3</researchViewY>
+        <researchViewY>7.7</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Obelisk"]</xpath>
       <value>
-        <researchViewY>6.3</researchViewY>
+        <researchViewY>7.7</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -185,13 +185,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Pottery"]/researchViewX</xpath>
       <value>
-        <researchViewX>5</researchViewX>
+        <researchViewX>0</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Pottery"]</xpath>
       <value>
-        <researchViewX>5</researchViewX>
+        <researchViewX>0</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -200,13 +200,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Pottery"]/researchViewY</xpath>
       <value>
-        <researchViewY>7</researchViewY>
+        <researchViewY>8.4</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Pottery"]</xpath>
       <value>
-        <researchViewY>7</researchViewY>
+        <researchViewY>8.4</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -245,13 +245,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Rugs"]/researchViewY</xpath>
       <value>
-        <researchViewY>3.5</researchViewY>
+        <researchViewY>2.8</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Rugs"]</xpath>
       <value>
-        <researchViewY>3.5</researchViewY>
+        <researchViewY>2.8</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -275,13 +275,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Statues"]/researchViewX</xpath>
       <value>
-        <researchViewX>6</researchViewX>
+        <researchViewX>2</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Statues"]</xpath>
       <value>
-        <researchViewX>6</researchViewX>
+        <researchViewX>2</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -290,13 +290,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Statues"]/researchViewY</xpath>
       <value>
-        <researchViewY>4.2</researchViewY>
+        <researchViewY>9.1</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Statues"]</xpath>
       <value>
-        <researchViewY>4.2</researchViewY>
+        <researchViewY>9.1</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -320,13 +320,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_WallCarvings"]/researchViewX</xpath>
       <value>
-        <researchViewX>5</researchViewX>
+        <researchViewX>2</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_WallCarvings"]</xpath>
       <value>
-        <researchViewX>5</researchViewX>
+        <researchViewX>2</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -365,13 +365,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Wallpapers"]/researchViewX</xpath>
       <value>
-        <researchViewX>6</researchViewX>
+        <researchViewX>7</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Wallpapers"]</xpath>
       <value>
-        <researchViewX>6</researchViewX>
+        <researchViewX>7</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -380,13 +380,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Wallpapers"]/researchViewY</xpath>
       <value>
-        <researchViewY>6.3</researchViewY>
+        <researchViewY>4.2</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Wallpapers"]</xpath>
       <value>
-        <researchViewY>6.3</researchViewY>
+        <researchViewY>4.2</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -406,9 +406,66 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]/prerequisites</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>VFE_Res_Rugs</li>
+        </prerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>VFE_Res_Rugs</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Sculpting"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Sculpting"]/prerequisites</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>VFE_Res_Pottery</li>
+        </prerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Sculpting"]</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>VFE_Res_Pottery</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]/prerequisites</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]/prerequisites</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>VFE_Res_WallCarvings</li>
+        </prerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]</xpath>
+      <value>
+        <prerequisites Inherit="False">
+          <li>VFE_Res_WallCarvings</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_WallCarvings"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_WallCarvings"]/prerequisites</xpath>
       <value>
         <prerequisites Inherit="False">
           <li>Cruesoe_Sculpting</li>
@@ -416,7 +473,7 @@
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]</xpath>
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_WallCarvings"]</xpath>
       <value>
         <prerequisites Inherit="False">
           <li>Cruesoe_Sculpting</li>

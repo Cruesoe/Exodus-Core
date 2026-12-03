@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchUnified.ReplacedProjectsDef>
+    <defName>Cruesoe_Emptied_VanillaFurnitureExpandedFarming</defName>
+    <label>research projects with nothing left to unlock</label>
+    <replacements>
+      <li>
+        <from>VFE_Res_FarmingTechniques</from>
+        <to>Cruesoe_CropCultivation</to>
+      </li>
+    </replacements>
+  </ResearchUnified.ReplacedProjectsDef>
+</Defs>
