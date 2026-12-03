@@ -8,10 +8,32 @@
     <li>1.7</li>
   </supportedVersions>
   <packageId>cruesoe.research.unified</packageId>
-  <description>One research tree for all your mods. Items from different mods are researched together in shared projects, overlapping content is removed, and research tabs with no projects are hidden. Every change loads only with the mods it touches.</description>
+  <description>One research tree for all your mods. Items from different mods are researched together in shared projects, overlapping content is removed, and research tabs with no projects are hidden. Every change loads only with the mods it touches.
+
+Research projects show a level instead of a cost: up to four stars in one of three tiers, twelve levels in all, so you can see at a glance how big a step a project is without counting points. Each project costs its level's amount, and a project the tree doesn't give a level, whichever mod adds it, gets the level nearest its cost when the game starts.
+
+The levels allow for a tribal start, so the vanilla extra cost for research above your colony's tech level, 50% per tech level, is turned off. You can turn it back on in the mod settings, where you can also pick the level symbols (gray, blue and gold stars; bronze, silver and gold stars; outlined, filled and edged stars; or dots, stars and diamonds) and type your own cost for each level.
+
+Safe to add to an existing save: research you've already finished stays finished.
+
+Not compatible with Research: Total or Research: Inflation, which change research costs themselves.</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <incompatibleWith>
+    <li>cruesoe.research.total</li>
+    <li>cruesoe.research.inflation</li>
+  </incompatibleWith>
   <loadAfter>
     <li>asunib.TheseAreOurPeople</li>
     <li>forti.rimmarket</li>
+    <li>LazyFridayStudio.UIRethemed.Core</li>
+    <li>OskarPotocki.VFE.Medieval2</li>
     <li>ReBuild.COTR.DoorsAndCorners</li>
     <li>ReGrowth.BOTR.Core</li>
     <li>sbz.Bookcase</li>

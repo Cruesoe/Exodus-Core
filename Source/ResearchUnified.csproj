@@ -2,8 +2,14 @@
   <PropertyGroup>
     <RootNamespace>ResearchUnified</RootNamespace>
     <AssemblyName>ResearchUnified</AssemblyName>
-    <Nullable>enable</Nullable>
-    <UseHarmony>false</UseHarmony>
-    <UnityModules>CoreModule</UnityModules>
+    <Nullable>disable</Nullable>
+    <UseHarmony>true</UseHarmony>
+    <UnityModules>CoreModule;IMGUIModule;TextRenderingModule</UnityModules>
   </PropertyGroup>
+
+  <!-- The UI Rethemed add-on is a separate project. -->
+  <ItemGroup>
+    <Compile Remove="UIRethemed\**" />
+    <None Remove="UIRethemed\**" />
+  </ItemGroup>
 </Project>

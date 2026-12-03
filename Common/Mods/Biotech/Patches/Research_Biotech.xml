@@ -645,27 +645,22 @@
       </value>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationFindMod">
-    <mods>
-      <li>Research: Levels</li>
-    </mods>
-    <match Class="PatchOperationConditional">
-      <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
-      <match Class="PatchOperationReplace">
-        <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
-        <value>
-          <level>5</level>
-        </value>
-      </match>
-      <nomatch Class="PatchOperationAddModExtension">
-        <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
-        <value>
-          <li Class="ResearchLevels.ResearchLevelExtension">
-            <level>5</level>
-          </li>
-        </value>
-      </nomatch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]/level</xpath>
+      <value>
+        <level>5</level>
+      </value>
     </match>
+    <nomatch Class="PatchOperationAddModExtension">
+      <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <li Class="ResearchUnified.ResearchLevelExtension">
+          <level>5</level>
+        </li>
+      </value>
+    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites</xpath>

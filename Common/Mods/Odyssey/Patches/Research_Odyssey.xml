@@ -458,27 +458,22 @@
       </value>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationFindMod">
-    <mods>
-      <li>Research: Levels</li>
-    </mods>
-    <match Class="PatchOperationConditional">
-      <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
-      <match Class="PatchOperationReplace">
-        <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
-        <value>
-          <level>7</level>
-        </value>
-      </match>
-      <nomatch Class="PatchOperationAddModExtension">
-        <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]</xpath>
-        <value>
-          <li Class="ResearchLevels.ResearchLevelExtension">
-            <level>7</level>
-          </li>
-        </value>
-      </nomatch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]/level</xpath>
+      <value>
+        <level>7</level>
+      </value>
     </match>
+    <nomatch Class="PatchOperationAddModExtension">
+      <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]</xpath>
+      <value>
+        <li Class="ResearchUnified.ResearchLevelExtension">
+          <level>7</level>
+        </li>
+      </value>
+    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="Fishing"]/baseCost</xpath>
@@ -495,27 +490,22 @@
       </value>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationFindMod">
-    <mods>
-      <li>Research: Levels</li>
-    </mods>
-    <match Class="PatchOperationConditional">
-      <xpath>/Defs/ResearchProjectDef[defName="Fishing"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
-      <match Class="PatchOperationReplace">
-        <xpath>/Defs/ResearchProjectDef[defName="Fishing"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
-        <value>
-          <level>2</level>
-        </value>
-      </match>
-      <nomatch Class="PatchOperationAddModExtension">
-        <xpath>/Defs/ResearchProjectDef[defName="Fishing"]</xpath>
-        <value>
-          <li Class="ResearchLevels.ResearchLevelExtension">
-            <level>2</level>
-          </li>
-        </value>
-      </nomatch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Fishing"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Fishing"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]/level</xpath>
+      <value>
+        <level>2</level>
+      </value>
     </match>
+    <nomatch Class="PatchOperationAddModExtension">
+      <xpath>/Defs/ResearchProjectDef[defName="Fishing"]</xpath>
+      <value>
+        <li Class="ResearchUnified.ResearchLevelExtension">
+          <level>2</level>
+        </li>
+      </value>
+    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]/baseCost</xpath>
@@ -532,27 +522,22 @@
       </value>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationFindMod">
-    <mods>
-      <li>Research: Levels</li>
-    </mods>
-    <match Class="PatchOperationConditional">
-      <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
-      <match Class="PatchOperationReplace">
-        <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
-        <value>
-          <level>4</level>
-        </value>
-      </match>
-      <nomatch Class="PatchOperationAddModExtension">
-        <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]</xpath>
-        <value>
-          <li Class="ResearchLevels.ResearchLevelExtension">
-            <level>4</level>
-          </li>
-        </value>
-      </nomatch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]/level</xpath>
+      <value>
+        <level>4</level>
+      </value>
     </match>
+    <nomatch Class="PatchOperationAddModExtension">
+      <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]</xpath>
+      <value>
+        <li Class="ResearchUnified.ResearchLevelExtension">
+          <level>4</level>
+        </li>
+      </value>
+    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]/baseCost</xpath>
@@ -569,27 +554,22 @@
       </value>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationFindMod">
-    <mods>
-      <li>Research: Levels</li>
-    </mods>
-    <match Class="PatchOperationConditional">
-      <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
-      <match Class="PatchOperationReplace">
-        <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
-        <value>
-          <level>9</level>
-        </value>
-      </match>
-      <nomatch Class="PatchOperationAddModExtension">
-        <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]</xpath>
-        <value>
-          <li Class="ResearchLevels.ResearchLevelExtension">
-            <level>9</level>
-          </li>
-        </value>
-      </nomatch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]/level</xpath>
+      <value>
+        <level>9</level>
+      </value>
     </match>
+    <nomatch Class="PatchOperationAddModExtension">
+      <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]</xpath>
+      <value>
+        <li Class="ResearchUnified.ResearchLevelExtension">
+          <level>9</level>
+        </li>
+      </value>
+    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]/prerequisites</xpath>

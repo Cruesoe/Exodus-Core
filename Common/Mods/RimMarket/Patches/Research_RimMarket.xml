@@ -60,27 +60,22 @@
       </value>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationFindMod">
-    <mods>
-      <li>Research: Levels</li>
-    </mods>
-    <match Class="PatchOperationConditional">
-      <xpath>/Defs/ResearchProjectDef[defName="RimMarket_MarketStalls"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]</xpath>
-      <match Class="PatchOperationReplace">
-        <xpath>/Defs/ResearchProjectDef[defName="RimMarket_MarketStalls"]/modExtensions/li[@Class="ResearchLevels.ResearchLevelExtension"]/level</xpath>
-        <value>
-          <level>3</level>
-        </value>
-      </match>
-      <nomatch Class="PatchOperationAddModExtension">
-        <xpath>/Defs/ResearchProjectDef[defName="RimMarket_MarketStalls"]</xpath>
-        <value>
-          <li Class="ResearchLevels.ResearchLevelExtension">
-            <level>3</level>
-          </li>
-        </value>
-      </nomatch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="RimMarket_MarketStalls"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="RimMarket_MarketStalls"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]/level</xpath>
+      <value>
+        <level>3</level>
+      </value>
     </match>
+    <nomatch Class="PatchOperationAddModExtension">
+      <xpath>/Defs/ResearchProjectDef[defName="RimMarket_MarketStalls"]</xpath>
+      <value>
+        <li Class="ResearchUnified.ResearchLevelExtension">
+          <level>3</level>
+        </li>
+      </value>
+    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="RimMarket_MarketStalls"]/prerequisites</xpath>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <ResearchUnified_SectionLevels>Research levels</ResearchUnified_SectionLevels>
+  <ResearchUnified_Style>Level symbols</ResearchUnified_Style>
+  <ResearchUnified_StyleTip>How a project's level is shown in place of its cost. Each style has three tiers of up to four symbols, one tier for each band of four levels.</ResearchUnified_StyleTip>
+  <ResearchUnified_StyleColors>Gray, blue and gold stars</ResearchUnified_StyleColors>
+  <ResearchUnified_StyleMedals>Bronze, silver and gold stars</ResearchUnified_StyleMedals>
+  <ResearchUnified_StyleOutlines>Outlined, filled and edged stars</ResearchUnified_StyleOutlines>
+  <ResearchUnified_StyleShapes>Dots, stars and diamonds</ResearchUnified_StyleShapes>
+  <ResearchUnified_CostsHint>What each level costs. Every project costs its level's amount; one without a level of its own gets the level nearest its cost. Changes apply when you restart the game; research you've finished stays finished.</ResearchUnified_CostsHint>
+  <ResearchUnified_CostsInvalid>Costs must be whole numbers above 0 that rise from level to level. Until they do, the last valid costs are kept.</ResearchUnified_CostsInvalid>
+  <ResearchUnified_ResetCosts>Reset costs</ResearchUnified_ResetCosts>
+  <ResearchUnified_ResetCostsTip>Puts every level back to its usual cost.</ResearchUnified_ResetCostsTip>
+  <ResearchUnified_NothingToReset>Every level has its usual cost.</ResearchUnified_NothingToReset>
+  <ResearchUnified_RestartNeeded>Restart the game for the new costs to apply.</ResearchUnified_RestartNeeded>
+
+  <ResearchUnified_SectionResearch>Research</ResearchUnified_SectionResearch>
+  <ResearchUnified_DisableTechLevelCostFactor>Disable tech level cost adjustment</ResearchUnified_DisableTechLevelCostFactor>
+  <ResearchUnified_DisableTechLevelCostFactorTip>Research above your faction's tech level costs what its level costs. The levels already allow for a tribal start. Without this, vanilla adds 50% to the cost for each tech level a project is above yours, on top of its level's cost.</ResearchUnified_DisableTechLevelCostFactorTip>
+
+</LanguageData>
