@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="RG_BerryCultivation"]/researchViewX</xpath>
       <value>
-        <researchViewX>8</researchViewX>
+        <researchViewX>2</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="RG_BerryCultivation"]</xpath>
       <value>
-        <researchViewX>8</researchViewX>
+        <researchViewX>2</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -20,13 +20,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="RG_BerryCultivation"]/researchViewY</xpath>
       <value>
-        <researchViewY>2.8</researchViewY>
+        <researchViewY>0.7</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="RG_BerryCultivation"]</xpath>
       <value>
-        <researchViewY>2.8</researchViewY>
+        <researchViewY>0.7</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -50,13 +50,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="RG_MushroomCultivation"]/researchViewX</xpath>
       <value>
-        <researchViewX>8</researchViewX>
+        <researchViewX>2</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="RG_MushroomCultivation"]</xpath>
       <value>
-        <researchViewX>8</researchViewX>
+        <researchViewX>2</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -65,13 +65,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="RG_MushroomCultivation"]/researchViewY</xpath>
       <value>
-        <researchViewY>4.2</researchViewY>
+        <researchViewY>2.8</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="RG_MushroomCultivation"]</xpath>
       <value>
-        <researchViewY>4.2</researchViewY>
+        <researchViewY>2.8</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -106,21 +106,74 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="RG_BerryCultivation"]/prerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ResearchProjectDef[defName="RG_BerryCultivation"]/prerequisites</xpath>
-      <value>
-        <prerequisites Inherit="False">
-          <li>Cruesoe_CropCultivation</li>
-        </prerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="RG_Plant_BerryCultivated"]/plant</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="RG_Plant_BerryCultivated"]/plant/sowResearchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="RG_Plant_BerryCultivated"]/plant/sowResearchPrerequisites</xpath>
+            <value>
+              <sowResearchPrerequisites Inherit="False">
+                <li>Cruesoe_Gardening</li>
+              </sowResearchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="RG_Plant_BerryCultivated"]/plant</xpath>
+            <value>
+              <sowResearchPrerequisites Inherit="False">
+                <li>Cruesoe_Gardening</li>
+              </sowResearchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
     <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="RG_BerryCultivation"]</xpath>
+      <xpath>/Defs/ThingDef[defName="RG_Plant_BerryCultivated"]</xpath>
       <value>
-        <prerequisites Inherit="False">
-          <li>Cruesoe_CropCultivation</li>
-        </prerequisites>
+        <plant>
+          <sowResearchPrerequisites Inherit="False">
+            <li>Cruesoe_Gardening</li>
+          </sowResearchPrerequisites>
+        </plant>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="RG_Plant_RaspberryCultivated"]/plant</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="RG_Plant_RaspberryCultivated"]/plant/sowResearchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="RG_Plant_RaspberryCultivated"]/plant/sowResearchPrerequisites</xpath>
+            <value>
+              <sowResearchPrerequisites Inherit="False">
+                <li>Cruesoe_Gardening</li>
+              </sowResearchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="RG_Plant_RaspberryCultivated"]/plant</xpath>
+            <value>
+              <sowResearchPrerequisites Inherit="False">
+                <li>Cruesoe_Gardening</li>
+              </sowResearchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="RG_Plant_RaspberryCultivated"]</xpath>
+      <value>
+        <plant>
+          <sowResearchPrerequisites Inherit="False">
+            <li>Cruesoe_Gardening</li>
+          </sowResearchPrerequisites>
+        </plant>
       </value>
     </nomatch>
   </Operation>
@@ -130,7 +183,7 @@
       <xpath>/Defs/ResearchProjectDef[defName="RG_MushroomCultivation"]/prerequisites</xpath>
       <value>
         <prerequisites Inherit="False">
-          <li>Cruesoe_CropCultivation</li>
+          <li>Cruesoe_Herbalism</li>
         </prerequisites>
       </value>
     </match>
@@ -138,7 +191,7 @@
       <xpath>/Defs/ResearchProjectDef[defName="RG_MushroomCultivation"]</xpath>
       <value>
         <prerequisites Inherit="False">
-          <li>Cruesoe_CropCultivation</li>
+          <li>Cruesoe_Herbalism</li>
         </prerequisites>
       </value>
     </nomatch>
