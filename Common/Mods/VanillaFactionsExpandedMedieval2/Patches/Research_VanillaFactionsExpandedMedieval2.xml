@@ -5,30 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Heraldry"]/baseCost</xpath>
       <value>
-        <baseCost>800</baseCost>
+        <baseCost>533</baseCost>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Heraldry"]</xpath>
       <value>
-        <baseCost>800</baseCost>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Heraldry"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Heraldry"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]/level</xpath>
-      <value>
-        <level>4</level>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAddModExtension">
-      <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Heraldry"]</xpath>
-      <value>
-        <li Class="ResearchUnified.ResearchLevelExtension">
-          <level>4</level>
-        </li>
+        <baseCost>533</baseCost>
       </value>
     </nomatch>
   </Operation>
@@ -37,30 +20,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_MedievalArchitecture"]/baseCost</xpath>
       <value>
-        <baseCost>800</baseCost>
+        <baseCost>533</baseCost>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_MedievalArchitecture"]</xpath>
       <value>
-        <baseCost>800</baseCost>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="VFEM2_MedievalArchitecture"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ResearchProjectDef[defName="VFEM2_MedievalArchitecture"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]/level</xpath>
-      <value>
-        <level>4</level>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAddModExtension">
-      <xpath>/Defs/ResearchProjectDef[defName="VFEM2_MedievalArchitecture"]</xpath>
-      <value>
-        <li Class="ResearchUnified.ResearchLevelExtension">
-          <level>4</level>
-        </li>
+        <baseCost>533</baseCost>
       </value>
     </nomatch>
   </Operation>

@@ -635,30 +635,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/baseCost</xpath>
       <value>
-        <baseCost>1000</baseCost>
+        <baseCost>500</baseCost>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
       <value>
-        <baseCost>1000</baseCost>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]/level</xpath>
-      <value>
-        <level>5</level>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAddModExtension">
-      <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
-      <value>
-        <li Class="ResearchUnified.ResearchLevelExtension">
-          <level>5</level>
-        </li>
+        <baseCost>500</baseCost>
       </value>
     </nomatch>
   </Operation>

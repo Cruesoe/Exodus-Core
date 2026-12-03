@@ -10,9 +10,9 @@
   <packageId>cruesoe.research.unified</packageId>
   <description>One research tree for all your mods. Items from different mods are researched together in shared projects, overlapping content is removed, and research tabs with no projects are hidden. Every change loads only with the mods it touches.
 
-Research projects show a level instead of a cost: up to four stars in one of three tiers, twelve levels in all, so you can see at a glance how big a step a project is without counting points. Each project costs its level's amount, and a project the tree doesn't give a level, whichever mod adds it, gets the level nearest its cost when the game starts.
+Research projects show a level instead of a cost: up to four stars in one of three tiers, twelve levels in all, so you can see at a glance how big a step a project is without counting points. When the game starts, every project's cost, whichever mod adds it, is rounded to the nearest level's cost.
 
-A project costs the same whatever era you start in: the vanilla extra cost for research above your colony's tech level, 50% per tech level, is removed. In the mod settings you can pick the level symbols (gray, blue and gold stars; bronze, silver and gold stars; outlined, filled and edged stars; or dots, stars and diamonds) and type your own cost for each level.
+A project costs the same whatever era you start in. Vanilla charges 50% more per tech level for research above your colony's; that extra is built into every project's cost as a tribal colony would pay it, so electricity costs a tribe, an industrial colony and a spacer colony the same. In the mod settings you can pick the level symbols (gray, blue and gold stars; bronze, silver and gold stars; outlined, filled and edged stars; or dots, stars and diamonds) and type your own cost for each level.
 
 Safe to add to an existing save: research you've already finished stays finished.
 

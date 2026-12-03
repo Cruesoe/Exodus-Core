@@ -106,23 +106,6 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="MF_BasicFurniture"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ResearchProjectDef[defName="MF_BasicFurniture"]/modExtensions/li[@Class="ResearchUnified.ResearchLevelExtension"]/level</xpath>
-      <value>
-        <level>2</level>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAddModExtension">
-      <xpath>/Defs/ResearchProjectDef[defName="MF_BasicFurniture"]</xpath>
-      <value>
-        <li Class="ResearchUnified.ResearchLevelExtension">
-          <level>2</level>
-        </li>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="ComplexFurniture"]/prerequisites</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="ComplexFurniture"]/prerequisites</xpath>

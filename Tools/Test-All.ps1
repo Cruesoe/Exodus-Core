@@ -27,12 +27,9 @@ $eras = 'Undefined', 'Animal', 'Neolithic', 'Medieval', 'Industrial', 'Spacer', 
 if ($table[0].referenceTechLevel -notin $eras) { $failures.Add("Unknown reference tech level $($table[0].referenceTechLevel)") }
 foreach ($e in @($table[0].excludedTechLevels.li)) { if ($e -notin $eras) { $failures.Add("Unknown excluded tech level $e") } }
 
-# Every level set by a patch is within the table
-foreach ($file in Get-ChildItem (Join-Path $root 'Common') -Recurse -Filter '*.xml' | Where-Object { $_.Directory.Name -eq 'Patches' }) {
-    foreach ($m in [regex]::Matches([IO.File]::ReadAllText($file.FullName), '<level>(\d+)</level>')) {
-        $lv = [int]$m.Groups[1].Value
-        if ($lv -lt 1 -or $lv -gt $costs.Count) { $failures.Add("$($file.Name): level $lv is out of range") }
-    }
+# Levels come from costs at startup, never from XML
+foreach ($file in Get-ChildItem (Join-Path $root 'Common') -Recurse -Filter '*.xml') {
+    if ([IO.File]::ReadAllText($file.FullName).Contains('ResearchUnified.ResearchLevelExtension')) { $failures.Add("$($file.Name) sets a research level") }
 }
 
 # Translation keys use the mod's prefix

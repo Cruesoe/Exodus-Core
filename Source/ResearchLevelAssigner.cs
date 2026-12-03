@@ -5,7 +5,7 @@ using Verse;
 
 namespace ResearchUnified;
 
-// Sets each project's cost to its level's cost: the level a patch gave it, or the nearest one.
+// Sets each project's cost to the level cost nearest its cost as a Neolithic colony pays it.
 public static class ResearchLevelAssigner
 {
     public const string LevelsDefName = "Cruesoe_ResearchLevels";
@@ -34,10 +34,8 @@ public static class ResearchLevelAssigner
             if (OriginalCosts.ContainsKey(project) || project.baseCost <= 0f || kept.Contains(project.defName)
                 || table.excludedTechLevels.Contains(project.techLevel) || IsExcludedTab(project.tab, excludedTabs))
                 continue;
+            int level = NearestLevel(project.baseCost * ReferenceCostFactor(project, table.referenceTechLevel), costs);
             ResearchLevelExtension extension = project.GetModExtension<ResearchLevelExtension>();
-            int level = extension != null && extension.level > 0
-                ? Mathf.Min(extension.level, costs.Count)
-                : NearestLevel(project.baseCost * ReferenceCostFactor(project, table.referenceTechLevel), costs);
             if (extension == null)
             {
                 extension = new ResearchLevelExtension();

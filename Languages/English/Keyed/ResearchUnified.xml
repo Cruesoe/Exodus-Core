@@ -8,7 +8,7 @@
   <ResearchUnified_StyleMedals>Bronze, silver and gold stars</ResearchUnified_StyleMedals>
   <ResearchUnified_StyleOutlines>Outlined, filled and edged stars</ResearchUnified_StyleOutlines>
   <ResearchUnified_StyleShapes>Dots, stars and diamonds</ResearchUnified_StyleShapes>
-  <ResearchUnified_CostsHint>What each level costs. Every project costs its level's amount; one without a level of its own gets the level nearest its cost. Changes apply when you restart the game; research you've finished stays finished.</ResearchUnified_CostsHint>
+  <ResearchUnified_CostsHint>What each level costs. When the game starts, every project's cost, with the extra a tribal colony pays for research above its tech level, is rounded to the nearest level. Changes apply when you restart the game; research you've finished stays finished.</ResearchUnified_CostsHint>
   <ResearchUnified_CostsInvalid>Costs must be whole numbers above 0 that rise from level to level. Until they do, the last valid costs are kept.</ResearchUnified_CostsInvalid>
   <ResearchUnified_ResetCosts>Reset costs</ResearchUnified_ResetCosts>
   <ResearchUnified_ResetCostsTip>Puts every level back to its usual cost.</ResearchUnified_ResetCostsTip>
