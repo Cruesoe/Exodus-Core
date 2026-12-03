@@ -450,4 +450,49 @@
       </value>
     </nomatch>
   </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="CE_PilloryResearch"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="CE_PilloryResearch"]/prerequisites</xpath>
+      <value>
+        <prerequisites Inherit="False" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="CE_PilloryResearch"]</xpath>
+      <value>
+        <prerequisites Inherit="False" />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="CE_RestraintPoleResearch"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="CE_RestraintPoleResearch"]/prerequisites</xpath>
+      <value>
+        <prerequisites Inherit="False" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="CE_RestraintPoleResearch"]</xpath>
+      <value>
+        <prerequisites Inherit="False" />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="CE_WallMountedCotResearch"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="CE_WallMountedCotResearch"]/prerequisites</xpath>
+      <value>
+        <prerequisites Inherit="False" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="CE_WallMountedCotResearch"]</xpath>
+      <value>
+        <prerequisites Inherit="False" />
+      </value>
+    </nomatch>
+  </Operation>
 </Patch>

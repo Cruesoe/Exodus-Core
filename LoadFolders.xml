@@ -36,7 +36,6 @@
     <li IfModActive="OskarPotocki.VFE.Empire">Common/Mods/VanillaFactionsExpandedEmpire</li>
     <li IfModActive="OskarPotocki.VFE.Medieval2">Common/Mods/VanillaFactionsExpandedMedieval2</li>
     <li IfModActive="OskarPotocki.VFE.Pirates">Common/Mods/VanillaFactionsExpandedPirates</li>
-    <li IfModActive="OskarPotocki.VFE.Tribals">Common/Mods/VanillaFactionsExpandedTribals</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
     <li IfModActive="VanillaExpanded.VFEArt">Common/Mods/VanillaFurnitureExpandedArt</li>
     <li IfModActive="VanillaExpanded.VFEFactory">Common/Mods/VanillaFurnitureExpandedFactory</li>
@@ -51,7 +50,6 @@
     <li IfModActive="VanillaExpanded.HelixienGas">Common/Mods/VanillaHelixienGasExpanded</li>
     <li IfModActive="VanillaExpanded.VPlantsEMore">Common/Mods/VanillaPlantsExpandedMorePlants</li>
     <li IfModActive="vanillaquestsexpanded.dronefactory">Common/Mods/VanillaQuestsExpandedDroneFactory</li>
-    <li IfModActive="VanillaExpanded.Recycling">Common/Mods/VanillaRecyclingExpanded</li>
     <li IfModActive="VanillaExpanded.Temperature">Common/Mods/VanillaTemperatureExpanded</li>
     <li IfModActive="OskarPotocki.VanillaVehiclesExpanded">Common/Mods/VanillaVehiclesExpanded</li>
     <li IfModActive="OskarPotocki.VanillaVehiclesExpandedTier3">Common/Mods/VanillaVehiclesExpandedTier3</li>
@@ -95,7 +93,6 @@
     <li IfModActive="OskarPotocki.VFE.Empire">Common/Mods/VanillaFactionsExpandedEmpire</li>
     <li IfModActive="OskarPotocki.VFE.Medieval2">Common/Mods/VanillaFactionsExpandedMedieval2</li>
     <li IfModActive="OskarPotocki.VFE.Pirates">Common/Mods/VanillaFactionsExpandedPirates</li>
-    <li IfModActive="OskarPotocki.VFE.Tribals">Common/Mods/VanillaFactionsExpandedTribals</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
     <li IfModActive="VanillaExpanded.VFEArt">Common/Mods/VanillaFurnitureExpandedArt</li>
     <li IfModActive="VanillaExpanded.VFEFactory">Common/Mods/VanillaFurnitureExpandedFactory</li>
@@ -110,7 +107,6 @@
     <li IfModActive="VanillaExpanded.HelixienGas">Common/Mods/VanillaHelixienGasExpanded</li>
     <li IfModActive="VanillaExpanded.VPlantsEMore">Common/Mods/VanillaPlantsExpandedMorePlants</li>
     <li IfModActive="vanillaquestsexpanded.dronefactory">Common/Mods/VanillaQuestsExpandedDroneFactory</li>
-    <li IfModActive="VanillaExpanded.Recycling">Common/Mods/VanillaRecyclingExpanded</li>
     <li IfModActive="VanillaExpanded.Temperature">Common/Mods/VanillaTemperatureExpanded</li>
     <li IfModActive="OskarPotocki.VanillaVehiclesExpanded">Common/Mods/VanillaVehiclesExpanded</li>
     <li IfModActive="OskarPotocki.VanillaVehiclesExpandedTier3">Common/Mods/VanillaVehiclesExpandedTier3</li>
