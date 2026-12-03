@@ -1,6 +1,5 @@
 using System.Collections.Generic;
 using RimWorld;
-using UnityEngine;
 using Verse;
 
 namespace ResearchUnified;
@@ -48,15 +47,12 @@ public static class ResearchLevelAssigner
         }
     }
 
-    // Vanilla's ResearchProjectDef.CostFactor, which this mod may turn off: +50% per tech level above the colony's, counted up to Industrial
+    // +50% per tech level above the colony's, like vanilla's CostFactor but without its cap at Industrial
     public static float ReferenceCostFactor(ResearchProjectDef project, TechLevel colony)
     {
-        if (project.techLevel == TechLevel.Undefined)
+        if (project.techLevel == TechLevel.Undefined || (int)colony >= (int)project.techLevel)
             return 1f;
-        int projectLevel = Mathf.Min((int)project.techLevel, (int)TechLevel.Industrial);
-        if ((int)colony >= projectLevel)
-            return 1f;
-        return 1f + (projectLevel - (int)colony) * 0.5f;
+        return 1f + ((int)project.techLevel - (int)colony) * 0.5f;
     }
 
     // 1-based; a cost exactly between two levels goes to the higher one
