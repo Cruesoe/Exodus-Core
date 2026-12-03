@@ -4,7 +4,6 @@
     <li>/</li>
     <li>Common</li>
     <li IfModNotActive="OskarPotocki.VFE.Tribals">Common/ResearchSpot</li>
-    <li IfModActive="sarg.alphacrafts">Common/Mods/AlphaCrafts</li>
     <li IfModActive="sarg.alphamechs">Common/Mods/AlphaMechs</li>
     <li IfModActive="Ludeon.RimWorld.Anomaly">Common/Mods/Anomaly</li>
     <li IfModActive="Mortis.ApexMechanoids">Common/Mods/ApexMechanoids</li>
@@ -31,6 +30,7 @@
     <li IfModActive="OskarPotocki.VFE.Medieval2">Common/Mods/VanillaFactionsExpandedMedieval2</li>
     <li IfModActive="OskarPotocki.VFE.Pirates">Common/Mods/VanillaFactionsExpandedPirates</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
+    <li IfModActive="VanillaExpanded.VFEArchitect">Common/Mods/VanillaFurnitureExpandedArchitect</li>
     <li IfModActive="VanillaExpanded.VFEArt">Common/Mods/VanillaFurnitureExpandedArt</li>
     <li IfModActive="VanillaExpanded.VFEFactory">Common/Mods/VanillaFurnitureExpandedFactory</li>
     <li IfModActive="VanillaExpanded.VFEFarming">Common/Mods/VanillaFurnitureExpandedFarming</li>
@@ -52,7 +52,6 @@
     <li>/</li>
     <li>Common</li>
     <li IfModNotActive="OskarPotocki.VFE.Tribals">Common/ResearchSpot</li>
-    <li IfModActive="sarg.alphacrafts">Common/Mods/AlphaCrafts</li>
     <li IfModActive="sarg.alphamechs">Common/Mods/AlphaMechs</li>
     <li IfModActive="Ludeon.RimWorld.Anomaly">Common/Mods/Anomaly</li>
     <li IfModActive="Mortis.ApexMechanoids">Common/Mods/ApexMechanoids</li>
@@ -79,6 +78,7 @@
     <li IfModActive="OskarPotocki.VFE.Medieval2">Common/Mods/VanillaFactionsExpandedMedieval2</li>
     <li IfModActive="OskarPotocki.VFE.Pirates">Common/Mods/VanillaFactionsExpandedPirates</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
+    <li IfModActive="VanillaExpanded.VFEArchitect">Common/Mods/VanillaFurnitureExpandedArchitect</li>
     <li IfModActive="VanillaExpanded.VFEArt">Common/Mods/VanillaFurnitureExpandedArt</li>
     <li IfModActive="VanillaExpanded.VFEFactory">Common/Mods/VanillaFurnitureExpandedFactory</li>
     <li IfModActive="VanillaExpanded.VFEFarming">Common/Mods/VanillaFurnitureExpandedFarming</li>
