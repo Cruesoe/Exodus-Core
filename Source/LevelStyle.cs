@@ -2,8 +2,8 @@ namespace ResearchUnified;
 
 public enum LevelStyle
 {
-    Colors,
     Medals,
+    Colors,
     Outlines,
     Shapes
 }
