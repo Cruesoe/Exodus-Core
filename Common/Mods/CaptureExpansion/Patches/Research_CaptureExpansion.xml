@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="CE_ElectricChairResearch"]/researchViewX</xpath>
       <value>
-        <researchViewX>10</researchViewX>
+        <researchViewX>15</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="CE_ElectricChairResearch"]</xpath>
       <value>
-        <researchViewX>10</researchViewX>
+        <researchViewX>15</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -50,13 +50,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="CE_GuillotineResearch"]/researchViewX</xpath>
       <value>
-        <researchViewX>9</researchViewX>
+        <researchViewX>14</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="CE_GuillotineResearch"]</xpath>
       <value>
-        <researchViewX>9</researchViewX>
+        <researchViewX>14</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -95,13 +95,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="CE_PilloryResearch"]/researchViewX</xpath>
       <value>
-        <researchViewX>8</researchViewX>
+        <researchViewX>13</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="CE_PilloryResearch"]</xpath>
       <value>
-        <researchViewX>8</researchViewX>
+        <researchViewX>13</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -140,13 +140,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="CE_PrisonerCages"]/researchViewX</xpath>
       <value>
-        <researchViewX>5</researchViewX>
+        <researchViewX>10</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="CE_PrisonerCages"]</xpath>
       <value>
-        <researchViewX>5</researchViewX>
+        <researchViewX>10</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -185,13 +185,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="CE_RestraintChairResearch"]/researchViewX</xpath>
       <value>
-        <researchViewX>2</researchViewX>
+        <researchViewX>7</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="CE_RestraintChairResearch"]</xpath>
       <value>
-        <researchViewX>2</researchViewX>
+        <researchViewX>7</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -230,13 +230,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="CE_RestraintCrossResearch"]/researchViewX</xpath>
       <value>
-        <researchViewX>9</researchViewX>
+        <researchViewX>14</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="CE_RestraintCrossResearch"]</xpath>
       <value>
-        <researchViewX>9</researchViewX>
+        <researchViewX>14</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -275,13 +275,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="CE_RestraintPoleResearch"]/researchViewX</xpath>
       <value>
-        <researchViewX>8</researchViewX>
+        <researchViewX>13</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="CE_RestraintPoleResearch"]</xpath>
       <value>
-        <researchViewX>8</researchViewX>
+        <researchViewX>13</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -320,13 +320,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="CE_RestraintRackResearch"]/researchViewX</xpath>
       <value>
-        <researchViewX>3</researchViewX>
+        <researchViewX>8</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="CE_RestraintRackResearch"]</xpath>
       <value>
-        <researchViewX>3</researchViewX>
+        <researchViewX>8</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -365,13 +365,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="CE_WallMountedCotResearch"]/researchViewX</xpath>
       <value>
-        <researchViewX>8</researchViewX>
+        <researchViewX>13</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="CE_WallMountedCotResearch"]</xpath>
       <value>
-        <researchViewX>8</researchViewX>
+        <researchViewX>13</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -410,13 +410,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="CE_XFrameRestraintResearch"]/researchViewX</xpath>
       <value>
-        <researchViewX>3</researchViewX>
+        <researchViewX>8</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="CE_XFrameRestraintResearch"]</xpath>
       <value>
-        <researchViewX>3</researchViewX>
+        <researchViewX>8</researchViewX>
       </value>
     </nomatch>
   </Operation>

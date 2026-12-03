@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_AerialVehicles"]/researchViewX</xpath>
       <value>
-        <researchViewX>23</researchViewX>
+        <researchViewX>28</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_AerialVehicles"]</xpath>
       <value>
-        <researchViewX>23</researchViewX>
+        <researchViewX>28</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -50,13 +50,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_BasicVehicles"]/researchViewX</xpath>
       <value>
-        <researchViewX>12</researchViewX>
+        <researchViewX>17</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_BasicVehicles"]</xpath>
       <value>
-        <researchViewX>12</researchViewX>
+        <researchViewX>17</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -95,13 +95,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]/researchViewX</xpath>
       <value>
-        <researchViewX>23</researchViewX>
+        <researchViewX>28</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]</xpath>
       <value>
-        <researchViewX>23</researchViewX>
+        <researchViewX>28</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -140,13 +140,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_ComplexVehicles"]/researchViewX</xpath>
       <value>
-        <researchViewX>26</researchViewX>
+        <researchViewX>31</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_ComplexVehicles"]</xpath>
       <value>
-        <researchViewX>26</researchViewX>
+        <researchViewX>31</researchViewX>
       </value>
     </nomatch>
   </Operation>

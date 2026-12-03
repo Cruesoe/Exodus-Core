@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VWE_HeavyWeapons"]/researchViewX</xpath>
       <value>
-        <researchViewX>20</researchViewX>
+        <researchViewX>25</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VWE_HeavyWeapons"]</xpath>
       <value>
-        <researchViewX>20</researchViewX>
+        <researchViewX>25</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -50,13 +50,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VWE_LaserTargetingSystems"]/researchViewX</xpath>
       <value>
-        <researchViewX>25</researchViewX>
+        <researchViewX>30</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VWE_LaserTargetingSystems"]</xpath>
       <value>
-        <researchViewX>25</researchViewX>
+        <researchViewX>30</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -95,13 +95,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VWE_TrenchWarfare"]/researchViewX</xpath>
       <value>
-        <researchViewX>15</researchViewX>
+        <researchViewX>20</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VWE_TrenchWarfare"]</xpath>
       <value>
-        <researchViewX>15</researchViewX>
+        <researchViewX>20</researchViewX>
       </value>
     </nomatch>
   </Operation>

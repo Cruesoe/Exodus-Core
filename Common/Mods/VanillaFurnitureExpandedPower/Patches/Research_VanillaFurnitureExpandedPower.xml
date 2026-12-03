@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_AdvancedBatteries"]/researchViewX</xpath>
       <value>
-        <researchViewX>12</researchViewX>
+        <researchViewX>17</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_AdvancedBatteries"]</xpath>
       <value>
-        <researchViewX>12</researchViewX>
+        <researchViewX>17</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -50,13 +50,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_AdvancedPowerSources"]/researchViewX</xpath>
       <value>
-        <researchViewX>17</researchViewX>
+        <researchViewX>22</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_AdvancedPowerSources"]</xpath>
       <value>
-        <researchViewX>17</researchViewX>
+        <researchViewX>22</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -95,13 +95,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_IndustrialGenerators"]/researchViewX</xpath>
       <value>
-        <researchViewX>11</researchViewX>
+        <researchViewX>16</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_IndustrialGenerators"]</xpath>
       <value>
-        <researchViewX>11</researchViewX>
+        <researchViewX>16</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -140,13 +140,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_NuclearPower"]/researchViewX</xpath>
       <value>
-        <researchViewX>17</researchViewX>
+        <researchViewX>22</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_NuclearPower"]</xpath>
       <value>
-        <researchViewX>17</researchViewX>
+        <researchViewX>22</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -185,13 +185,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_TidalPower"]/researchViewX</xpath>
       <value>
-        <researchViewX>11</researchViewX>
+        <researchViewX>16</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_TidalPower"]</xpath>
       <value>
-        <researchViewX>11</researchViewX>
+        <researchViewX>16</researchViewX>
       </value>
     </nomatch>
   </Operation>

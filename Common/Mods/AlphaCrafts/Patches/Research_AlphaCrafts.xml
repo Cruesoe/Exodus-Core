@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AC_ArtisanDairyProcessing"]/researchViewX</xpath>
       <value>
-        <researchViewX>10</researchViewX>
+        <researchViewX>15</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AC_ArtisanDairyProcessing"]</xpath>
       <value>
-        <researchViewX>10</researchViewX>
+        <researchViewX>15</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -50,13 +50,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AC_ArtisanalFermentation"]/researchViewX</xpath>
       <value>
-        <researchViewX>12</researchViewX>
+        <researchViewX>17</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AC_ArtisanalFermentation"]</xpath>
       <value>
-        <researchViewX>12</researchViewX>
+        <researchViewX>17</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -95,13 +95,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AC_ArtisanalGrinding"]/researchViewX</xpath>
       <value>
-        <researchViewX>10</researchViewX>
+        <researchViewX>15</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AC_ArtisanalGrinding"]</xpath>
       <value>
-        <researchViewX>10</researchViewX>
+        <researchViewX>15</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -140,13 +140,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AC_BottlingTechniques"]/researchViewX</xpath>
       <value>
-        <researchViewX>10</researchViewX>
+        <researchViewX>15</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AC_BottlingTechniques"]</xpath>
       <value>
-        <researchViewX>10</researchViewX>
+        <researchViewX>15</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -185,13 +185,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AC_ComplexArtisanalCrafting"]/researchViewX</xpath>
       <value>
-        <researchViewX>1</researchViewX>
+        <researchViewX>6</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AC_ComplexArtisanalCrafting"]</xpath>
       <value>
-        <researchViewX>1</researchViewX>
+        <researchViewX>6</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -230,13 +230,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AC_Infusing"]/researchViewX</xpath>
       <value>
-        <researchViewX>2</researchViewX>
+        <researchViewX>7</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AC_Infusing"]</xpath>
       <value>
-        <researchViewX>2</researchViewX>
+        <researchViewX>7</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -275,13 +275,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AC_MiscellaneousArtisanalCrafting"]/researchViewX</xpath>
       <value>
-        <researchViewX>0</researchViewX>
+        <researchViewX>5</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AC_MiscellaneousArtisanalCrafting"]</xpath>
       <value>
-        <researchViewX>0</researchViewX>
+        <researchViewX>5</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -320,13 +320,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AC_OilExtraction"]/researchViewX</xpath>
       <value>
-        <researchViewX>10</researchViewX>
+        <researchViewX>15</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AC_OilExtraction"]</xpath>
       <value>
-        <researchViewX>10</researchViewX>
+        <researchViewX>15</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -365,13 +365,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AC_VinegarBrewing"]/researchViewX</xpath>
       <value>
-        <researchViewX>10</researchViewX>
+        <researchViewX>15</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AC_VinegarBrewing"]</xpath>
       <value>
-        <researchViewX>10</researchViewX>
+        <researchViewX>15</researchViewX>
       </value>
     </nomatch>
   </Operation>

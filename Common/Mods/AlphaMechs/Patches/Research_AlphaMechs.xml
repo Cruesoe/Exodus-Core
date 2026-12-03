@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AM_Cryptoharmonization"]/researchViewX</xpath>
       <value>
-        <researchViewX>28</researchViewX>
+        <researchViewX>33</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AM_Cryptoharmonization"]</xpath>
       <value>
-        <researchViewX>28</researchViewX>
+        <researchViewX>33</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -50,13 +50,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AM_HeavyMechtech"]/researchViewX</xpath>
       <value>
-        <researchViewX>21</researchViewX>
+        <researchViewX>26</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AM_HeavyMechtech"]</xpath>
       <value>
-        <researchViewX>21</researchViewX>
+        <researchViewX>26</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -95,13 +95,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AM_MechanoidBeamcasting"]/researchViewX</xpath>
       <value>
-        <researchViewX>25</researchViewX>
+        <researchViewX>30</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AM_MechanoidBeamcasting"]</xpath>
       <value>
-        <researchViewX>25</researchViewX>
+        <researchViewX>30</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -140,13 +140,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AM_QuantumPulseMessaging"]/researchViewX</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AM_QuantumPulseMessaging"]</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -185,13 +185,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AM_StandardMechtech"]/researchViewX</xpath>
       <value>
-        <researchViewX>19</researchViewX>
+        <researchViewX>24</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AM_StandardMechtech"]</xpath>
       <value>
-        <researchViewX>19</researchViewX>
+        <researchViewX>24</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -230,13 +230,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AM_UltraHeavyMechtech"]/researchViewX</xpath>
       <value>
-        <researchViewX>25</researchViewX>
+        <researchViewX>30</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AM_UltraHeavyMechtech"]</xpath>
       <value>
-        <researchViewX>25</researchViewX>
+        <researchViewX>30</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -275,13 +275,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AM_VoidLinkConnectivity"]/researchViewX</xpath>
       <value>
-        <researchViewX>26</researchViewX>
+        <researchViewX>31</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AM_VoidLinkConnectivity"]</xpath>
       <value>
-        <researchViewX>26</researchViewX>
+        <researchViewX>31</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -320,13 +320,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="AM_WorkerStandardMechtech"]/researchViewX</xpath>
       <value>
-        <researchViewX>18</researchViewX>
+        <researchViewX>23</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="AM_WorkerStandardMechtech"]</xpath>
       <value>
-        <researchViewX>18</researchViewX>
+        <researchViewX>23</researchViewX>
       </value>
     </nomatch>
   </Operation>

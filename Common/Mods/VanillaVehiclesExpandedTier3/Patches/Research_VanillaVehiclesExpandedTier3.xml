@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_BattleTanks"]/researchViewX</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_BattleTanks"]</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -50,13 +50,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_BigRigs"]/researchViewX</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_BigRigs"]</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -95,13 +95,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_Cherokee"]/researchViewX</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_Cherokee"]</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -140,13 +140,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_ClassicCars"]/researchViewX</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_ClassicCars"]</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -185,13 +185,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_LightArmoredVehicles"]/researchViewX</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_LightArmoredVehicles"]</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -230,13 +230,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_Louie"]/researchViewX</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_Louie"]</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -275,13 +275,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_OffroadJeeps"]/researchViewX</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_OffroadJeeps"]</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -320,13 +320,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_RocketArtillery"]/researchViewX</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_RocketArtillery"]</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -365,13 +365,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_SelfpropelledArtillery"]/researchViewX</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_SelfpropelledArtillery"]</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -410,13 +410,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_SiegePods"]/researchViewX</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_SiegePods"]</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -455,13 +455,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_SuperCars"]/researchViewX</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_SuperCars"]</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>32</researchViewX>
       </value>
     </nomatch>
   </Operation>
