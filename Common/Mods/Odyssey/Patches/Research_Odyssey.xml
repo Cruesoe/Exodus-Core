@@ -466,6 +466,25 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/TerrainDef[defName="Substructure"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/TerrainDef[defName="Substructure"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>BasicGravtech</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/TerrainDef[defName="Substructure"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>BasicGravtech</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="Building_KidOutfitStand"]/researchPrerequisites</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ThingDef[defName="Building_KidOutfitStand"]/researchPrerequisites</xpath>

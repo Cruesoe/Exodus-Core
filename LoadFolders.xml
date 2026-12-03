@@ -15,7 +15,10 @@
     <li IfModActive="forti.rimmarket">Common/Mods/RimMarket</li>
     <li IfModActive="Ludeon.RimWorld.Royalty">Common/Mods/Royalty</li>
     <li IfModActive="asunib.TheseAreOurPeople">Common/Mods/TheseAreOurPeople</li>
+    <li IfModActive="cyanobot.toddlers">Common/Mods/Toddlers</li>
+    <li IfModActive="smashphil.dropspot">Common/Mods/TradeShipsDropSpot</li>
     <li IfModActive="VanillaExpanded.VEE">Common/Mods/VanillaEventsExpanded</li>
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">Common/Mods/VanillaExpandedFramework</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
     <li>1.6</li>
@@ -36,7 +39,10 @@
     <li IfModActive="forti.rimmarket">Common/Mods/RimMarket</li>
     <li IfModActive="Ludeon.RimWorld.Royalty">Common/Mods/Royalty</li>
     <li IfModActive="asunib.TheseAreOurPeople">Common/Mods/TheseAreOurPeople</li>
+    <li IfModActive="cyanobot.toddlers">Common/Mods/Toddlers</li>
+    <li IfModActive="smashphil.dropspot">Common/Mods/TradeShipsDropSpot</li>
     <li IfModActive="VanillaExpanded.VEE">Common/Mods/VanillaEventsExpanded</li>
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">Common/Mods/VanillaExpandedFramework</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
     <li>1.7</li>
