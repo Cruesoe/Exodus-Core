@@ -41,6 +41,7 @@ Not compatible with Research: Total or Research: Inflation, which change researc
     <li>sbz.NeatStorage</li>
     <li>smashphil.dropspot</li>
     <li>VanillaExpanded.VEE</li>
+    <li>VanillaExpanded.VFEArchitect</li>
     <li>VanillaExpanded.VFECore</li>
     <li>VanillaExpanded.VHE</li>
   </loadAfter>

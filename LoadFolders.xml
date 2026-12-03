@@ -20,6 +20,7 @@
     <li IfModActive="VanillaExpanded.VEE">Common/Mods/VanillaEventsExpanded</li>
     <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">Common/Mods/VanillaExpandedFramework</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
+    <li IfModActive="VanillaExpanded.VFEArchitect">Common/Mods/VanillaFurnitureExpandedArchitect</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
     <li>1.6</li>
     <li IfModActive="LazyFridayStudio.UIRethemed.Core">1.6/Mods/UIRethemedCore</li>
@@ -44,6 +45,7 @@
     <li IfModActive="VanillaExpanded.VEE">Common/Mods/VanillaEventsExpanded</li>
     <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">Common/Mods/VanillaExpandedFramework</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
+    <li IfModActive="VanillaExpanded.VFEArchitect">Common/Mods/VanillaFurnitureExpandedArchitect</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
     <li>1.7</li>
     <li IfModActive="LazyFridayStudio.UIRethemed.Core">1.7/Mods/UIRethemedCore</li>

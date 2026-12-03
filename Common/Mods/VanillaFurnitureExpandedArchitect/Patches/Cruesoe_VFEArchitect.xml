@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationRemove">
+    <xpath>/Defs/ThingDef[defName="VFEArch_LogWall"]</xpath>
+  </Operation>
+  <!-- Defined only with Royalty. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/TerrainDef[defName="VFEArch_FineWoodenFloor"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/TerrainDef[defName="VFEArch_FineWoodenFloor"]</xpath>
+    </match>
+  </Operation>
+</Patch>
